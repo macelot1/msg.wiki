@@ -10,10 +10,11 @@ Przykładem mogą być Czasy Niepokoju – które wydarzyły się raptem 100 lat
 
 Pokonawszy boga morderstwa Bhaala, poszukiwacz przygód imieniem Cyric został wyniesiony do boskości, obejmując domeny śmierci, okrucieństwa i morderstwa. Jego towarzyszka – czarodziejka przejęła na siebie kontrolowanie całej magii i stała się kolejnym wcieleniem Mystry.
 
-Od tego czasu przetasowań w panteonie było wiele. Lista bóstw jest np.[ tutaj](https://www.dndbeyond.com/sources/basic-rules/appendix-b-gods-of-the-multiverse#DeitiesoftheForgottenRealms). Szczegóły trzeba sobie googlować, albo przeglądać[ Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page).
+Od tego czasu przetasowań w panteonie było wiele. Lista bóstw jest np. [tutaj](https://www.dndbeyond.com/sources/basic-rules/appendix-b-gods-of-the-multiverse#DeitiesoftheForgottenRealms). Szczegóły trzeba sobie googlować, albo przeglądać [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page).
 
-Zapomniane Krainy to tysiące miast i osad, setki królestw, księstw i plemion. Nie sposób wszystkich opisać z ich legendami, władcami i mieszkańcami. Całą mapę można obejrzeć[ tutaj](https://static.wikia.nocookie.net/baldursgategame/images/2/26/Faerun_Map.jpg/revision/latest?cb=20120229174510).
+Zapomniane Krainy to tysiące miast i osad, setki królestw, księstw i plemion. Nie sposób wszystkich opisać z ich legendami, władcami i mieszkańcami. Całą mapę można obejrzeć [tutaj](https://static.wikia.nocookie.net/baldursgategame/images/2/26/Faerun_Map.jpg/revision/latest?cb=20120229174510).
 
+![](https://github.com/macelot1/msg/blob/main/frmsg.png)
 
 Naszą opowieść chciałbym rozpocząć gdzieś na północno-zachodnim wybrzeżu Morza Spadających Gwiazd. Na statki kupieckie przemierzające te wody czyhają piraci, ale głębiny morza, które powstało – według legend – w wyniku upadku na ziemię jednego z księżyców lub uderzenia komety, skrywają różne magiczne stwory oraz relikty starożytnych miast, które prosperowały na tym terenie przed kataklizmem.
 
