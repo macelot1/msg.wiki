@@ -7,7 +7,7 @@
 ## Dramatis Personae
 ###
 ## Lokacje
-### Faerun
+### [Faerun](https://github.com/macelot1/msg/wiki/Faerun)
 ### Sembia
 #### Yhaunn
 ### Doliny
