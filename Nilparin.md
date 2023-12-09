@@ -1,6 +1,7 @@
 # Nilparin
 
 ![Nilparin](https://github.com/macelot1/msg/blob/main/nilparin.jpg)
+
 Wizerunek z portretu pamięciowego.
 
 ## Życiorys
