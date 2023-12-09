@@ -8,7 +8,7 @@
 ### Bohaterowie
 #### [Nilparin](https://github.com/macelot1/msg/wiki/Nilparin)
 #### [Mario](https://github.com/macelot1/msg/wiki/Mario)
-#### [Florio]((https://github.com/macelot1/msg/wiki/Florio)
+#### [Florio](https://github.com/macelot1/msg/wiki/Florio)
 #### [Maekar](https://github.com/macelot1/msg/wiki/Maekar)
 ### NPC
 #### [Sundambar](https://github.com/macelot1/msg/wiki/Sundambar)
