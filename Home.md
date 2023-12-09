@@ -5,7 +5,8 @@
 ### [Akt I](https://github.com/macelot1/msg/wiki/akt-i)
 ### [Akt II](https://github.com/macelot1/msg/wiki/akt-ii)
 ## Dramatis Personae
-###
+### Bohaterowie
+
 ## Lokacje
 ### [Faerun](https://github.com/macelot1/msg/wiki/Faerun)
 ### Sembia
