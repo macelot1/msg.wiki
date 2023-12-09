@@ -1,0 +1,6 @@
+# Sundambar
+![Sundambar](https://github.com/macelot1/msg/blob/main/sundambar.jpg)
+
+Elf, przez całe życie myśliwy, obecnie podaje się za kapłana Phenoora - choć tak naprawdę jest warlockiem. Zimą znalazł w lesie ruiny elfickiej wieży. Tam nawiązał z nim kontakt Phenoor i obiecał, że jeśli wioska będzie mu oddawała cześć, to on obdarzy swoich wyznawców dostatkiem. Teraz jest najwyższym autorytetem w Łukach, gdy Wielkie Łowy się ziściły. Ma krótkie brązowe włosy. Sprężyste ruchy myśliwego, ale twarz i sylwetkę zaokrągloną - przytył, gdy przestał polować. Nosi lnianą koszulę, bogato wyszywaną w motyw oka i fal. Spodnie i buty ma ze świetniej jakości skór. Czasami zakłada świetnie wykończoną skórznię. Z zachowania jest wyniosły, przekonany o własnej wielkości. Wyraża się bardzo patetycznie, ale nie jest dobrym mówcą.
+
+Drużyna pokonała go, ale zamiast zadać śmiertelny cios - darowała mu życie. Wraz z garstką ocalałych z masakry mieszkańców Łuków uciekł do Scardale. Tam przekształcił swoich wyznawców w kult Phenoora, głosząc, że to nowe wcielenie Qotala. Korzystając z zamieszek w mieście, które wywołała śmierć Remiego Wittona i aresztowanie jego spadkobierców - siłą przejął kontrolę nad świątynią Phenoora i uwięził Aravę Hizu, przełożoną kościoła Qotala w Scardale.
