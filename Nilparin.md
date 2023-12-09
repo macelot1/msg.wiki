@@ -1,5 +1,7 @@
 # Nilparin
 
+![Nilparin](https://github.com/macelot1/msg/blob/main/nilparin.jpg)
+
 ## Życiorys
 Tajemniczy wędrowiec w opowieściach i legendach często okazuje się królem na wygnaniu lub herosem ukrywającym się przed tropiącym go złem. Nilparin nie jest bohaterem opowieści i legend.
 
