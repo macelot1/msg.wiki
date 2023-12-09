@@ -9,5 +9,5 @@
 ## Lokacje
 ### [Faerun](https://github.com/macelot1/msg/wiki/Faerun)
 ### Sembia
-#### [Yhaunn] (https://github.com/macelot1/msg/wiki/Yhaunn)
+#### [Yhaunn](https://github.com/macelot1/msg/wiki/Yhaunn)
 ### Doliny
