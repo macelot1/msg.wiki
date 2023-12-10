@@ -11,3 +11,5 @@ Od tego czasu Meakar szuka własnej drogi, chcąc przywrócić równowagę, któ
 Wydarzenia ostatnich tygodni uświadomiły mu, że być może jego ścieżka nie prowadzi go ku zepsutym zębom wieśniaków i chorobom wenerycznym miejskich prostytutek i ich klientów, ale ku większym celom.
 
 Na statku [Fistandii](https://github.com/macelot1/msg/wiki/Fistandia) po raz pierwszy w życiu musiał zmierzyć się z demonami - i po raz pierwszy w życiu poczuł zew swojego diabelskiego dziedzictwa. Czy jego przodkiem był jakiś mieszkaniec Dziewięciu Piekieł, czy też jest owocem jakiegoś paktu zawartego z którymś z diabłów - nadal jest to tajemnicą. Ale Maekar czuje, że - jeśli tylko zechce - może sięgnąć po moc płynącą z piekielnej krwii, która płynie w jego żyłach.  
+
+# [Powrót](https://github.com/macelot1/msg/wiki)
