@@ -60,3 +60,21 @@ Czasy największej świetności – a raczej największej potęgi – Zentharimo
 
 Kiedy pochłaniacie ostatnie okruszki pieczywa i oddajecie pusty dzbanek, gospodarz uśmiecha się i życzy bezpiecznych wędrówek. Gdy oddala się do swoich obowiązków słyszycie tylko, jak pod nosem nuci melodię pieśni o trzech bohaterach, dodając od czasu do czasu rytmiczne klepnięcie w udo.
 
+## Plotki, które ludzie opowiadali w karczmach wiosną
+
+- Do miasta ma niedługo przyjechać cyrk. Podobno mają tresowane smoki i pokaz walki wilkołaków. A z poprzedniego miasta musieli uciekać, bo kilkoro dzieci, które przyszły na przedstawienie w ciągu jednej nocy postarzało się o 20 lat.
+
+- Łowiecka osada o nazwie Łuki (położona na południowym brzegu, niecały dzień drogi w górę rzeki) wyprawia festyn z okazji nadzwyczaj udanego polowania. Podobno w ostatnim miesiącu zebrali więcej skór, mięsa i rogów niż przez cały zeszły rok.
+
+- Biesiadnicy, którzy świętowali niedawno na weselu jednego z mieszkańców, zapadli na dziwną chorobę. Podejrzewasz, że to jakieś silne zatrucie pokarmowe, ale właściciel gospody, w której odbywała się wieczerza przekonuje, że ktoś musiał rzucić zły czar.
+
+- W osadzie torfiarzy, która znajduje się na bagnistej wyspie, tragedia dotknęła pewną rodzinę: zaginęła dwójka ich dzieci. Miejscowi wiedzą, że zarówno bagna są zdradliwe, jak i rzeka potrafi porwać nawet w pozornie płytkim miejscu. Ludzie jednak gadają też o wiedźmie z lasów, która ponoć porywa dzieci. Do pomocy nikt się nie pali, bo to rodzina diabląt…
+
+- Magister Scardale podobno na starość zwariował. Podobno straż miejska musiała go kilka dni temu gonić i łapać, bo biegał w nocy po długim pirsie całkiem nagusieńki, tylko sobie piór w rzyć nawsadzał i krzyczał, że jest pawiem.
+
+- Zentharimowie mają się podobno wycofać z miasta, bo im się już nie opłaca tutaj dłużej siedzieć. Ale inni ludzie gadają, że wręcz przeciwnie, że sypią złotem i przyjmują najemników na lewo i prawo i szykują się, żeby miasto przejąć.
+
+- Galgrick jest druidem, który mieszka w wiosce drwali i dba o to, by ludzie zachowali równowagę w lesie, z którego wycinają drzewa. Galgrick przesłał ci wiadomość z pytaniem, czy nie masz na sprzedaż maści przeciw oparzeniom, bo drwale potrzebują teraz każdej ilości. Nadchodzi czas wyrębu jesionów popielnych – rzadkiego gatunku drzewa, które ma bardzo gorącą żywicę, ale jest odporne na ogień.
+
+
+
