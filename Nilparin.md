@@ -15,3 +15,5 @@ Los, przeznaczenie, a może przypadek - sprawiły, że wraz z grupą podobnych s
 
 ## Ważne wydarzenia 
 Po pokonaniu [Psa](https://github.com/macelot1/msg/wiki/Pies) i jego bandy, do Nilparina przemówił [Phenoor](https://github.com/macelot1/msg/wiki/Phenoor). Obiecał mu, że 
+
+# [Powrót](https://github.com/macelot1/msg/wiki)
