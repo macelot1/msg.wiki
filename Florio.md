@@ -1,7 +1,8 @@
-Każde dziecko ma szalone pomysły na to, kim zostanie, jak dorośnie. Paladynem, potężnym czarodziejem, królem piratów czy smoczym jeźdźcem. Florio był jednak wychowany w porządnym domu i jego ścieżka kariery nie była przedmiotem wątpliwości.
 # Florio
 
 ![Florio](https://github.com/macelot1/msg/blob/main/florio.png)
+
+Każde dziecko ma szalone pomysły na to, kim zostanie, jak dorośnie. Paladynem, potężnym czarodziejem, królem piratów czy smoczym jeźdźcem. Florio był jednak wychowany w porządnym domu i jego ścieżka kariery nie była przedmiotem wątpliwości.
 
 Rodzice Floria byli poważanymi i zamożnymi kupcami i rzemieślnikami, a on sam miał kształcić się w rodzinnym fachu, by wspierać i z czasem przejąć rodzinną schedę. Nikt go nie pytał o zdanie, bo po co? Florio nie wkładał jednak za wiele serca w naukę, co namiętnie było mu wypominane przez rodziców.
 
