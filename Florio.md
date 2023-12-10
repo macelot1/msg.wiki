@@ -1,5 +1,3 @@
-# Florio
-
 ![Florio](https://github.com/macelot1/msg/blob/main/florio.png)
 
 Każde dziecko ma szalone pomysły na to, kim zostanie, jak dorośnie. Paladynem, potężnym czarodziejem, królem piratów czy smoczym jeźdźcem. Florio był jednak wychowany w porządnym domu i jego ścieżka kariery nie była przedmiotem wątpliwości.
