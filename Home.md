@@ -1,9 +1,9 @@
 # Kampania Morze Spadających Gwiazd
 
 ## Historia
-### [Prolog](https://github.com/macelot1/msg/wiki/prolog)
-### [Akt I](https://github.com/macelot1/msg/wiki/akt-i)
-### [Akt II](https://github.com/macelot1/msg/wiki/akt-ii)
+### [Prolog](https://github.com/macelot1/msg/wiki/Prolog)
+### [Akt I](https://github.com/macelot1/msg/wiki/Akt-i)
+### [Akt II](https://github.com/macelot1/msg/wiki/Akt-ii)
 ## Dramatis Personae
 ### Bohaterowie
 #### [Nilparin](https://github.com/macelot1/msg/wiki/Nilparin)
@@ -18,3 +18,6 @@
 ### Sembia
 #### [Yhaunn](https://github.com/macelot1/msg/wiki/Yhaunn)
 ### Doliny
+#### [Scaredale](https://github.com/macelot1/msg/wiki/Scaredale)
+#### [Łuki](https://github.com/macelot1/msg/wiki/Luki)
+#### [Torfy](https://github.com/macelot1/msg/wiki/Torfy)
