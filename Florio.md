@@ -11,3 +11,5 @@ Ucieczka z domu była trudną decyzją, ale dopiero samodzielne życie okazało 
 A gdy w końcu poczuł nadzieję, że los się do niego uśmiechnął i pchnął go na ścieżkę przygody, sławy i bogactwa - gdy wydawał ostatnie tchnienie przywalony stertą książek, zgorzkniały ocenił swoje życie jako pasmo porażek.
 
 Wbrew wszelkim oczekiwaniom dostał drugą szansę od tajemniczego Phenoora. Skorzystał z niej - bo kto na krawędzi życia i śmierci by odmówił. Ale historia zatacza koło i jego patron jest kolejną osobą (?), której oczekiwaniom nie może sprostać. Problem w tym, że teraz tak łatwo się nie wywinie…
+
+# [Powrót](https://github.com/macelot1/msg/wiki)
