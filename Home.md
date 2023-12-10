@@ -11,6 +11,7 @@
 #### [Florio](https://github.com/macelot1/msg/wiki/Florio)
 #### [Maekar](https://github.com/macelot1/msg/wiki/Maekar)
 ### NPC
+#### [Fistandia](https://github.com/macelot1/msg/wiki/Fistandia)
 #### [Sundambar](https://github.com/macelot1/msg/wiki/Sundambar)
 #### [Arava Hizu](https://github.com/macelot1/msg/wiki/Arava)
 ### Siły wyższe
