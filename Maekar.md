@@ -1,5 +1,3 @@
-# Maekar
-
 ![Maekar](https://github.com/macelot1/msg/blob/main/maekar.jpg)
 
 Zapomniane Krainy są niezwykle różnorodne pod względem istot, które je zamieszkują. Ludzie, elfy, krasnoludy, gobliny, gnomy, drakony, niziołki, centaury, goliaty - osoby o przeróżnych kształtach, kolorach i rozmiarach można napotkać na bazarach, gościńcach i w karczmach Faerunu. Mimo to diabelstwa budzą złe emocje nawet w najbardziej tolerancyjnych wspólnotach. Czy to wina przesądów, czy też otaczającej tieflingi aury - ciężko powiedzieć.
