@@ -21,6 +21,6 @@
 ### Sembia
 #### [Yhaunn](https://github.com/macelot1/msg/wiki/Yhaunn)
 ### Doliny
-#### [Scaredale](https://github.com/macelot1/msg/wiki/Scaredale)
+#### [Scardale](https://github.com/macelot1/msg/wiki/Scardale)
 #### [Łuki](https://github.com/macelot1/msg/wiki/Luki)
 #### [Torfy](https://github.com/macelot1/msg/wiki/Torfy)
