@@ -16,7 +16,9 @@ Krasnoludopodobny rozmówca spojrzał przenikliwym wzroskiem na rozmówcę.
 
 -- Drugie dwa dla mnie. Jestem Broghok, mówią na mnie Pies - uścisk dłoni, który po tych słowach nastąpił przypieczętował los zarówno wątpliwej reputacji żeglarza, zarówno niespełnionego artysty, jak i wielu innych, dużo potężniejszych istot.
 
+
 ***
+
 
 Kolejne kilkanaście godzin Florio spędził na zagadywaniu potencjalnych podróżnych i namawianiu ich na podróż statkiem. W końcu udało mu się przekonać czterech nieszczęśników: starszego skrybę i jego ucznia, łowcę Nilparina i kapłana Mario do zaokrętowania się na Raponę.
 
@@ -34,4 +36,4 @@ Rapona została przez Sh'eenaz i jej wojowników uszkodzona, a w kadłubie morza
 
 Jednak zamiast niego - przemówił Phenoor. Każdy z trzech bohaterów usłyszał inną obietnicę, sięgającą najgłębszych pragnień - w zamian za wierność dla tej nieznanej, choć niewątpliwie potężnej istoty. Rozważając w duszy te propozycje, drużyna ruszyła w dalszą drogę - na przełaj przez puszczę, w kierunku Scardale.
 
-[Akt I](
+[Akt I](https://github.com/macelot1/msg/wiki/Akt-i)
