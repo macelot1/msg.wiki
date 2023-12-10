@@ -10,7 +10,7 @@ Rano, zgodnie z zapowiedziami Stefosa, budzą was odgłosy wstającego do kolejn
 
 Zajmujecie się śniadaniem, a zanim wasz dobrodziej zdąży odejść jeden z was rzuca pytanie. 
 
-– _O Scardale pytacie… _– Stefos zawiesza na chwilę głos – _to nie to samo miasto co kiedyś. Jak mój tatko się rodził, to w mieście żyło ze dwa jak nie trzy razy tyle luda co teraz. Ale najpierw zeszły orki z gór. To było jak tatko był jeszcze chłopakiem. Co się dało, to z pól chłopy zebrały i za murami się skryli. Rok cały minął, jak w zamknięciu siedzieli i skórę z butów obgryzali. I pewnie by z głodu wszystkie pomarli, gdyby nie Purpurowe Smoki. _
+– _O Scardale pytacie…_ – Stefos zawiesza na chwilę głos – _to nie to samo miasto co kiedyś. Jak mój tatko się rodził, to w mieście żyło ze dwa jak nie trzy razy tyle luda co teraz. Ale najpierw zeszły orki z gór. To było jak tatko był jeszcze chłopakiem. Co się dało, to z pól chłopy zebrały i za murami się skryli. Rok cały minął, jak w zamknięciu siedzieli i skórę z butów obgryzali. I pewnie by z głodu wszystkie pomarli, gdyby nie Purpurowe Smoki._
 
 Słyszeliście, bo kto nie słyszał, o armii Cormyru, czyli feudalnego królestwa, w którym bardzo silny jest rycerski etos. Rządząca tam od setek lat dynastia Obarskyrów ma w herbie właśnie purpurowego smoka.
 
@@ -24,11 +24,11 @@ Nie można ich nazwać państwem, bo formalnie nie mają roszczeń terytorialnyc
 
 Czasy największej świetności – a raczej największej potęgi – Zentharimowie mają już za sobą. Ostentacyjnie źli przywódcy – jak czarodziej Manshoon czy kapłan Fzoul – którzy jawnie prowadzili armie pod czarnymi chorągwiami, by niszczyć, podbijać i rabować, zginęli w potyczkach z bohaterami albo z rąk spiskowców z własnej organizacji. Oficjalnie Twierdza Zenthil wróciła do korzeni i zajmuje się handlem i ochroną, ale dla tych, którzy choć trochę orientują się w sytuacji na świecie, ta przemiana jest tylko pozorna.
 
-– _Najpierw to podobno ludziska się cieszyli, bo żołdacy spokojni byli, przykaz mieli, żeby nie szabrować i nie gwałcić. Więc można było sporo srebra i złota dostać, bo żarli wszystko, co im się sprzedało. Ale się magistrowi ze Scardale to nie podobało, bo zaczynało brakować kaszy i piwa w mieście. _
+– _Najpierw to podobno ludziska się cieszyli, bo żołdacy spokojni byli, przykaz mieli, żeby nie szabrować i nie gwałcić. Więc można było sporo srebra i złota dostać, bo żarli wszystko, co im się sprzedało. Ale się magistrowi ze Scardale to nie podobało, bo zaczynało brakować kaszy i piwa w mieście._
 
 – _Zaprosił magister jednych i drugich w mury, żeby te, jak się mówi – negocjacje, prowadzić. A tym nie trzeba było dwa razy powtarzać i się od razu jak do siebie wprowadzili. Sporo domów w mieście stało pustych – siła ludzi zginęła od najazdu orków, potem wielu uciekło, jak nie było co jeść i z kim handlować. A żołdacy się rozgościli i porządek też się rozluźnił._
 
-– _Panowie sobie na zamku rozmowy prowadzili. Tygodnie mijały, miesiące. Uczty tylko i bankiety – a w mieście takie zgorszenie przyszło _– Stefos splunął z obrzydzeniem – _że nie dziwota, że ich bogowie pokarali. Po Zentharimach to się nic dobrego nie można spodziewać, ale Sembijczycy nie byli wcale lepsi. _
+– _Panowie sobie na zamku rozmowy prowadzili. Tygodnie mijały, miesiące. Uczty tylko i bankiety – a w mieście takie zgorszenie przyszło_ – Stefos splunął z obrzydzeniem – _że nie dziwota, że ich bogowie pokarali. Po Zentharimach to się nic dobrego nie można spodziewać, ale Sembijczycy nie byli wcale lepsi._
 
 – _Jedni i drudzy, to już ja nawet pamiętam, bo chłopaczkiem małym byłem, na wyścigi się chcieli przypodobać mieszkańcom, a złota nie żałowali. Festyny urządzali, aktorów i muzykantów sprowadzali co chwila, święto za świętem._ 
 
