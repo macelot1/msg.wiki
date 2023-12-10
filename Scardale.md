@@ -60,7 +60,7 @@ Czasy największej świetności – a raczej największej potęgi – Zentharimo
 
 Kiedy pochłaniacie ostatnie okruszki pieczywa i oddajecie pusty dzbanek, gospodarz uśmiecha się i życzy bezpiecznych wędrówek. Gdy oddala się do swoich obowiązków słyszycie tylko, jak pod nosem nuci melodię pieśni o trzech bohaterach, dodając od czasu do czasu rytmiczne klepnięcie w udo.
 
-## Plotki, które ludzie opowiadali w karczmach wiosną
+## Plotki, które wiosną ludzie opowiadali w karczmach
 
 - Do miasta ma niedługo przyjechać cyrk. Podobno mają tresowane smoki i pokaz walki wilkołaków. A z poprzedniego miasta musieli uciekać, bo kilkoro dzieci, które przyszły na przedstawienie w ciągu jednej nocy postarzało się o 20 lat.
 
