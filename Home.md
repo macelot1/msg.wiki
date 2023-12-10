@@ -13,6 +13,9 @@
 ### NPC
 #### [Sundambar](https://github.com/macelot1/msg/wiki/Sundambar)
 #### [Arava Hizu](https://github.com/macelot1/msg/wiki/Arava)
+### Siły wyższe
+#### [Qotal](https://github.com/macelot1/msg/wiki/Qotal)
+#### [Phenoor](https://github.com/macelot1/msg/wiki/Phenoor)
 ## Lokacje
 ### [Faerun](https://github.com/macelot1/msg/wiki/Faerun)
 ### Sembia
