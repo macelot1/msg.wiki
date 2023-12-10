@@ -1,3 +1,6 @@
+Qotal, bóstwo światła, życia. Pierzasty Smok, Zaginiony Bóg.
+
+![qotal](https://github.com/macelot1/msg/blob/main/qotal.png)
 
 ## Mit
 Qotal był najstarszym synem Kukula i Maztiki - bogini, której imieniem nazwano cały kontynent. Święte pieśni mówią, że kiedy Kukul stworzył ludzi, Qotal najpierw dał im dar mowy i chęć uczenia się. Później, gdy stał się zazdrosny o to, jak bardzo ludzie czcili jego matkę, dał im kukurydzę, za co ludzie czcili go jeszcze bardziej.
