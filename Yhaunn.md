@@ -1,1 +1,3 @@
 Yhaunn to nadmorskie miasto Sembia zbudowane na terenie starożytnego kamieniołomu. To najstarsze miasto w Sembii, to małe, ale tętniące życiem miejsce. Ze względu na brak miejsca do rozrastania się miast na boki, większość domów ma po kilka kondygnacji. Port handlowy obsługuje wiele tras kupieckich i mocno konkuruje z nieodległym i odbudowującym pozycję Scardale o pierwszeństwo w tym regionie Morza Spadających Gwiazd.
+
+![Yhaunn](https://github.com/macelot1/msg/blob/main/prolog.jpg)
