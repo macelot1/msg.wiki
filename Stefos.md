@@ -8,7 +8,7 @@ Stefos przy pierwszym spotkaniu z drużyną opowiedział im o historii i ówczes
 
 ## Opowieść gospodarza Stefosa
 
-Rano, zgodnie z zapowiedziami [Stefosa](https://github.com/macelot1/msg/wiki/Stefos), budzą was odgłosy wstającego do kolejnego dnia pracy gospodarstwa. Piejący kogut, ryczące bydło, trzaskające drzwi wychodka... 
+Rano, zgodnie z zapowiedziami Stefosa, budzą was odgłosy wstającego do kolejnego dnia pracy gospodarstwa. Piejący kogut, ryczące bydło, trzaskające drzwi wychodka... 
 
 – _Dzień dobry_ – wita was sam gospodarz, niosąc zawinięte w liście chrzanu jeszcze ciepłe podpłomyki, dzbanek mleka i kilka jajek. – Z_jedzcie coś przed wyjściem, żeby nie mówili, że Stefos głodnych gości pożegnał._
 
