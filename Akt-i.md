@@ -33,3 +33,8 @@ Drużyna spotkała także [Maekara](https://github.com/macelot1/msg/wiki/Maekar)
 ## Wielkie łowy w Łukach
 
 ## Kto zabił Remiego Wittona
+
+
+## Ciąg dalszy: [Akt II](https://github.com/macelot1/msg/wiki/Akt-ii)
+
+# [Powrót](https://github.com/macelot1/msg/wiki)
