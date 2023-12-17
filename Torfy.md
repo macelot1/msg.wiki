@@ -36,3 +36,5 @@ W końcu tragedia spotkała rodzinę diabelstw żyjących w Torfach. Dwoje ich d
 Resztę znacie. Grupka poszukiwaczy przygód podążyła tropem zaginionych dzieci, odkryła ołtarz i jaskinię i stoczyła heroiczny bój z przerażającą zjawą. Być może w lepszym świecie ona miałaby szansę na przebaczenie, na ukojenie bólu. 
 
 Ale gdy życie wędrowców zawisło na włosku, nie było czasu ani możliwości, by starać się o zdjęcie klątwy. Dopiero stal i magia przyniosły koniec cierpień dwóm matkom, które straciły swoje dzieci – jednej bezpowrotnie, drugiej – cudem ocalone. Jednej, której ból przetrwał nawet śmierć oraz drugiej, która przez ból stanęła na krawędzi życia.
+
+# [Powrót](https://github.com/macelot1/msg/wiki)
