@@ -10,7 +10,7 @@ Stefos przy pierwszym spotkaniu z drużyną opowiedział im o historii i ówczes
 
 Rano, zgodnie z zapowiedziami Stefosa, budzą was odgłosy wstającego do kolejnego dnia pracy gospodarstwa. Piejący kogut, ryczące bydło, trzaskające drzwi wychodka... 
 
-– _Dzień dobry_ – wita was sam gospodarz, niosąc zawinięte w liście chrzanu jeszcze ciepłe podpłomyki, dzbanek mleka i kilka jajek. – Z_jedzcie coś przed wyjściem, żeby nie mówili, że Stefos głodnych gości pożegnał._
+– _Dzień dobry_ – wita was sam gospodarz, niosąc zawinięte w liście chrzanu jeszcze ciepłe podpłomyki, dzbanek mleka i kilka jajek. – _Zjedzcie coś przed wyjściem, żeby nie mówili, że Stefos głodnych gości pożegnał._
 
 Zajmujecie się śniadaniem, a zanim wasz dobrodziej zdąży odejść jeden z was rzuca pytanie. 
 
