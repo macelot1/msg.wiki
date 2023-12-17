@@ -25,3 +25,6 @@
 #### [Scardale](https://github.com/macelot1/msg/wiki/Scardale)
 #### [Łuki](https://github.com/macelot1/msg/wiki/Luki)
 #### [Torfy](https://github.com/macelot1/msg/wiki/Torfy)
+## Kategoria rezydualna
+#### [Radość Pozawymiarowych Przestrzeni](https://github.com/macelot1/msg/wiki/RPP)
+#### [Dziennik Kapitański](https://github.com/macelot1/msg/wiki/Dziennik_kapitanski)
