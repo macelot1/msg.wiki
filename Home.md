@@ -26,5 +26,5 @@
 #### [Łuki](https://github.com/macelot1/msg/wiki/Luki)
 #### [Torfy](https://github.com/macelot1/msg/wiki/Torfy)
 ## Kategoria rezydualna
-#### [Radość Pozawymiarowych Przestrzeni](https://github.com/macelot1/msg/wiki/RPP)
+#### [Radość Pozawymiarowych Przestrzeni](https://github.com/macelot1/msg/wiki/Rado%C5%9B%C4%87-Pozawymiarowych-Przestrzeni)
 #### [Dziennik Kapitański](https://github.com/macelot1/msg/wiki/Dziennik_kapitanski)
