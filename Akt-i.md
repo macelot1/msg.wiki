@@ -8,7 +8,13 @@ Drużyna eksplorowała posiadłość, napotykając tam konstrukty (m.in. homuncu
 
 ![Kminek](https://github.com/macelot1/msg/blob/main/kminek.jpg)
 
-Jedna z potyczek (z konstruktem - ożywioną stertą książek) zakończyła się śmiercią [Florio](https://github.com/macelot1/msg/wiki/Florio). 
+Jedna z potyczek (z konstruktem - ożywioną stertą książek) zakończyła się śmiercią [Florio](https://github.com/macelot1/msg/wiki/Florio). Bard do tej pory w swoim życiu nie wyznawał żadnego z bogów, dokonał niczego wielkiego, nie wyróżnił się na tyle, by któreś z bóstw się zainteresowało jego duszą. Dlatego tę duszę, zmierzającą ku nicości, przechwycił [Phenoor](https://github.com/macelot1/msg/wiki/Phenoor) i złożył Florio propozycję trudną do odrzucenia - przywróci barda do życia, w zamian za jego służbę. W ten sposób bard stał się czarownikiem (warlock), któremu mocy udzielał jego patron.
+
+[Nilparin](https://github.com/macelot1/msg/wiki/Nilparin) i [Mario](https://github.com/macelot1/msg/wiki/Mario) początkowo nieufnie przyjęli powrót towarzysza do życia, jednak przezwyciężyli to uprzedzenie i razem wydostali się z posiadłości Fistandii - z powrotem do obozowiska w puszczy.
+
+Magiczna figurka, którą zabrali ze sobą odczarowała kozę. Ta jednak okazała się nie asystentem czarodziejki, ale brodatym diabłem
+
+![Brodaty diabeł](https://github.com/macelot1/msg/blob/main/beardeddevil.png)
 
 ## Scardale
 
