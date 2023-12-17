@@ -12,7 +12,7 @@ Jedna z potyczek (z konstruktem - ożywioną stertą książek) zakończyła si�
 
 [Nilparin](https://github.com/macelot1/msg/wiki/Nilparin) i [Mario](https://github.com/macelot1/msg/wiki/Mario) początkowo nieufnie przyjęli powrót towarzysza do życia, jednak przezwyciężyli to uprzedzenie i razem wydostali się z posiadłości Fistandii - z powrotem do obozowiska w puszczy.
 
-Magiczna figurka, którą zabrali ze sobą odczarowała kozę. Ta jednak okazała się nie asystentem czarodziejki, ale brodatym diabłem
+Magiczna figurka, którą zabrali ze sobą odczarowała kozę. Ta jednak okazała się nie asystentem czarodziejki, ale brodatym diabłem. Po ciężkiej walce drużyna pokonała stwora, zbadała wejście do podziemi, ale do nich nie weszał. Bohaterowie ruszyli w dalszą drogę przez puszczę w kierunku Scardale, odnotowując po drodze nienaturalny brak zwierzyny.
 
 ![Brodaty diabeł](https://github.com/macelot1/msg/blob/main/beardeddevil.png)
 
