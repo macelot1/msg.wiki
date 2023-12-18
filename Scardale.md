@@ -62,7 +62,7 @@ Kiedy pochłaniacie ostatnie okruszki pieczywa i oddajecie pusty dzbanek, gospod
 
 ## Plan miasta
 
-![mapa Scardale](https://github.com/macelot1/msg/blob/main/scardale.png)
+![mapa Scardale](https://github.com/macelot1/msg/blob/main/scardale-miasto.png)
 
 1. Dawny zamek, obecnie siedziba rodu Wittonów
 2. Świątynia Qotala, obecnie pod kontrolą kultu Phenoora
