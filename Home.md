@@ -14,6 +14,7 @@
 #### [Fistandia](https://github.com/macelot1/msg/wiki/Fistandia)
 #### [Sundambar](https://github.com/macelot1/msg/wiki/Sundambar)
 #### [Arava Hizu](https://github.com/macelot1/msg/wiki/Arava)
+#### [Boblin](https://github.com/macelot1/msg/wiki/Boblin)
 ### Siły wyższe
 #### [Qotal](https://github.com/macelot1/msg/wiki/Qotal)
 #### [Phenoor](https://github.com/macelot1/msg/wiki/Phenoor)
