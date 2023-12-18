@@ -60,6 +60,27 @@ Czasy największej świetności – a raczej największej potęgi – Zentharimo
 
 Kiedy pochłaniacie ostatnie okruszki pieczywa i oddajecie pusty dzbanek, gospodarz uśmiecha się i życzy bezpiecznych wędrówek. Gdy oddala się do swoich obowiązków słyszycie tylko, jak pod nosem nuci melodię pieśni o trzech bohaterach, dodając od czasu do czasu rytmiczne klepnięcie w udo.
 
+## Plan miasta
+
+![mapa Scardale](https://github.com/macelot1/msg/blob/main/scardale.png)
+
+1. Dawny zamek, obecnie siedziba rodu Wittonów
+2. Świątynia Qotala, obecnie pod kontrolą kultu Phenoora
+3. Świątynia bogini kupców Waukeen
+4. Tawerna Śpiewająca Syrena
+5. Dzielnica kowali i płatnerzy
+6. Ulica Pergaminów
+7. Ulica Piękna
+8. Główny rynek
+9. Siedziba Magistra Scardale
+10. Północno-Zachodnia Baszta, siedziba Zentharimów
+11. Północon-Wschodnia Baszta, siedziba Sembijczyków
+12. Wejście do kanałów od strony morza
+13. Przystań rybacka
+14. Strażnica na wyspie
+15. Siedziba Portowców
+16. Fontanna Czterech Delfinów, obok gospoda pod Skaczącą Rybą
+
 ## Plotki, które wiosną ludzie opowiadali w karczmach
 
 - Do miasta ma niedługo przyjechać cyrk. Podobno mają tresowane smoki i pokaz walki wilkołaków. A z poprzedniego miasta musieli uciekać, bo kilkoro dzieci, które przyszły na przedstawienie w ciągu jednej nocy postarzało się o 20 lat.
