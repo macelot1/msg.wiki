@@ -24,7 +24,7 @@
 #### [Yhaunn](https://github.com/macelot1/msg/wiki/Yhaunn)
 ### Doliny
 #### [Scardale](https://github.com/macelot1/msg/wiki/Scardale)
-#### [Łuki](https://github.com/macelot1/msg/wiki/Luki)
+#### [Łuki](https://github.com/macelot1/msg/wiki/Łuki)
 #### [Torfy](https://github.com/macelot1/msg/wiki/Torfy)
 ## Kategoria rezydualna
 #### [Radość Pozawymiarowych Przestrzeni](https://github.com/macelot1/msg/wiki/Rado%C5%9B%C4%87-Pozawymiarowych-Przestrzeni)
