@@ -1,5 +1,7 @@
 Elf, kapłan i ostatni wyznawca bogini płodności, której imię zostało już zapomniane. W młodości poślubił elfkę i zbudował dom na wyspie u ujścia Ashaby, w pobliżu miejsca, gdzie obecnie znajduje się osada [[Torfy|Torfy]]. 
 
+![Zelphar](https://github.com/macelot1/msg/blob/main/zelphar.jpg)
+
 On i ona doczekali się potomstwa. Dwojga dzieci, co u elfów jest szczególnym błogosławieństwem. Nie wiadomo co dokładnie się wydarzyło – jedno jest pewne, dzieci te zmarły. Czy była to nagła choroba, czy zabłądziły na bagnach, a może ktoś je skrzywdził – może nigdy się nie dowiemy.
 
 Rozpacz matki była jednak potężna, rozdzierająca. On próbował ją pocieszyć na jedyny sposób jaki potrafił. Zaprowadził ją na wyspę, na której kiedyś oddawali cześć bogini. Ale ona czuła się przez boginkę zdradzona. Wyrwała się i uciekła.
