@@ -67,6 +67,8 @@ Resztę znacie. Grupka poszukiwaczy przygód podążyła tropem zaginionych dzie
 
 Ale gdy życie wędrowców zawisło na włosku, nie było czasu ani możliwości, by starać się o zdjęcie klątwy. Dopiero stal i magia przyniosły koniec cierpień dwóm matkom, które straciły swoje dzieci – jednej bezpowrotnie, drugiej – cudem ocalone. Jednej, której ból przetrwał nawet śmierć oraz drugiej, która przez ból stanęła na krawędzi życia.
 
+![Banshee](https://github.com/macelot1/msg/blob/main/banshee.jpg)
+
 ## Wielkie łowy w Łukach
 
 ## Kto zabił Remiego Wittona
