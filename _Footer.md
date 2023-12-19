@@ -1,1 +1,1 @@
-# [Powrót](https://github.com/macelot1/msg/wiki)
+# [Strona początkowa](https://github.com/macelot1/msg/wiki)
