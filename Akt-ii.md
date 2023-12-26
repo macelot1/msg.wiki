@@ -13,4 +13,6 @@ Drużyna odkryła, że goście gospody są iluzjami, zaś karczmarz - konstrukte
 
 Gracze znaleźli w karczmie swój ekwipunek - w tym skrzynię z dokumentami Wittona. Zabrali większość rzeczy, skrzynię zostawili w pokoju. W jednym z pokojów odnaleźli także staruszkę-elfkę. Podejrzewali, że jest to Fistandia. Ona jednak sama nie pamiętała nic, przejawiając głęboką demencję.
 
-Florio wyciągnął z kieszeni barmana klucz, co wywołało zaburzenie stabilności - plan cienia przeniknął do karczmy, iluzje zniknęły, a sam barman zamienił się w demona cienia. Po walce drużyna rozdzieliła się. 
+Florio wyciągnął z kieszeni barmana klucz, co wywołało zaburzenie stabilności - plan cienia przeniknął do karczmy, iluzje zniknęły, a sam barman zamienił się w demona cienia. Po walce drużyna rozdzieliła się. Maekar przypadkiem przeniósł się do "kieszeni" nazwanej Maelstorm, a wkrótce po nim podążył Nilparin. Florio zszedł do korytarza Nieskończonej Ciemności, a Mario za nim. Kapłan chciał zabrać ze sobą staruszkę, ta jednak nagle zniknęła.
+
+Maekar i Nilparin trafili na statek, który okazał się 
