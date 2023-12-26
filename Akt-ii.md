@@ -3,10 +3,12 @@
 Drużyna rozpoczęła przeszukiwanie statku Fistandii od pokładu. 
 
 
-## W kostce Fistandii
+## W Kostce Fistandii
 
-Gracze wrócili do świadomości w karczmie. Nie pamiętali, jak się w niej znaleźli. Odkryli, że goście gospody są iluzjami, zaś karczmarz - konstruktem. Co jakiś czas rzeczywistość karczmy "migała", na mgnienie oka tracąc spójność. Gracze odkryli swój ekwipunek - w tym skrzynię z dokumentami. Zabrali większość rzeczy, skrzynię zostawili w pokoju. 
+Drużyna, czego przez dłuższy czas nie była świadoma - została przeniesiona do wnętrza Kostki Fistandii: stworzonej przez czarodziejkę siedziby, składającej się z połączonych portalami mini-wymiarów. Wszelkie istoty, których Fistandia nie zaprosiła, trafiały do karczmy, która służyła za humanitarne więzienie - pozbawieni pamięci "goście" mogli w wygodnych warunkach czekać na decyzję czarodziejki dotyczącą swojego losu.
 
-W jednym z pokojów odnaleźli także staruszkę-elfkę. Podejrzewali, że jest to Fistandia. Ona jednak sama nie pamiętała nic, przejawiając głęboką demencję.
+Bohaterowie wrócili po spotkaniu z Phenoorem do świadomości właśnie karczmie. Nie pamiętali, jak się w niej znaleźli. Dopiero później, po wypiciu mikstur przywrócenia pamięci, uświadomili sobie, że spędzili w tym miejscu kilka-kilkanaście dni, dochodząc do zdrowia i podejmując nieudolne próby wydostania się z karczmy-więzienia. I każdorazowo zapominając o wcześniejszych próbach. Aż do tej ostatniej, która zakończyła się powodzeniem.
 
-Naruszenie spójności karczmy przez wykradzenie klucza barmanowi spowodowało, że konstrukt zamienił się w 
+Drużyna odkryła, że goście gospody są iluzjami, zaś karczmarz - konstruktem. Co jakiś czas rzeczywistość karczmy "migała", na mgnienie oka tracąc spójność. Zaburzenia spójności rzeczywistości wywoływane były przez powoli wyczerpującą się energię Silnika - magicznej konstrukcji, która czerpała z kryształów energię, utrzymującą wszystkie międzywymiarowe przestrzenie Kostki.
+
+Gracze znaleźli w karczmie swój ekwipunek - w tym skrzynię z dokumentami Wittona. Zabrali większość rzeczy, skrzynię zostawili w pokoju. W jednym z pokojów odnaleźli także staruszkę-elfkę. Podejrzewali, że jest to Fistandia. Ona jednak sama nie pamiętała nic, przejawiając głęboką demencję.
