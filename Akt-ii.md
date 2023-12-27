@@ -33,4 +33,34 @@ Maekar i Nilparin doprowadzili do zderzenia statku ze skałami wokół wyspy, co
 
 ### Nieskończona Ciemność
 
-Mario i Florio w tym samym czasie znaleźli się w korytarzu wypełnionym magiczną ciemnością. 
+Mario i Florio w tym samym czasie znaleźli się w korytarzu wypełnionym magiczną ciemnością. Szybko odkryli salę z portalem, który prowadził do Gabinetu, wówczas tego jednak nie wiedzieli. Zdecydowali się, by kontynuować eksplorację korytarza. Wpadli w pułapkę - dół i w ostatniej chwili odnaleźli mechanizm blokujący pułapkę, co uratowało im życie. Ciężko ranni kontynuowali wędrówkę, aż natknęli się na leże wielkiego pająka. Sprytne wykorzystanie iluzji wystraszyło bestię na chwilę.
+
+To pozwoliło im na ucieczkę. Gonieni przez stwora odkryli, że korytarz zapętla się, a jedynym wyjściem jest portal, który odkryli na początku. Przeszedłszy przez niego, znaleźli się w Gabinecie.
+
+### Gabinet 1
+
+Mario i Florio trafili do gabinetu Fistandii. Składały się na niego dwie sale. W pierwszej na trzech ścianach umieszczono w sumie sześć portali - po dwa na każdej. Dwa były nieaktywne, pozostałe prowadziły do Kryształowej Farmy, Piekielnej Kuźni, Maelstormu oraz Nieskończonej Ciemności. Tym ostatnim przybyli bohaterowie.
+
+Czwarta ściana miała drzwi do drugiej sali. W niej znajdowało się biurko, regały z książkami, półki z eksponatami, skrzynia oraz gablota z kulą energii. Na fotelu za biurkiem siedziała staruszka, którą wcześniej spotkali bohaterowie. Nie mogła sobie przypomnieć, jak się tu znalazła.
+
+Przeglądając notatki Florio odkrył, że znajdują się w przestrzeni połączonych ze sobą mini-wymiarów. Dowiedzieli się także, że gdzieś znajdują się mikstury przywracające pamięć - nie ma ich jednak w Gabinecie. 
+
+Drużynie udało się uruchomić kulę energii w gablocie, która okazała się przejściem do Silnika. W dużej sali odkryli wielką konstrukcję złożoną z niebieskich kryształów, które zasilały poszczególne części składowe Kostki. Zauważyli także, że oprócz tych przestrzeni, które wymienione są w notatkach Fistandii, jest jeszcze jedna, która pobiera bardzo dużo mocy i doprowadza do wyczerpywania się energii z kryształów.
+
+![silnik](https://github.com/macelot1/msg/blob/main/silnik.png)
+
+Mario i Florio po odpoczynku i nabraniu sił postanowili udać się do Farmy Kryształów, zabierając ze sobą staruszkę.
+
+### Farma Kryształów
+
+Farma Kryształów to zawieszona wysoko w przestworzach konstrukcja złożona z wielkiej skały, na której rosły niebieskie kryształy, połączonej grubymi łańcuchami z trzema kamiennymi platformami. Mario, Florio i staruszka pojawili się na jeden z platform w kręgu teleportacyjnym. Kilkaset metrów nad sobą zobaczyli żaglowiec, spadający z dziury w niebie i ciągnący za sobą rozszerzający się stożek burzy. 
+
+Nie mogąc skorzystać z portalu, przez który przeszli z powodu jego dezaktywacji, próbowali przejść po łańcuchach na środkową skałę, a stamtąd do drugiej platformy, na której znajdował się kolejny krąg teleportacyjny. 
+
+Jednocześnie spadający wraz ze statkiem Nilparin i Maekar wykorzystali swoje czary, umiejętności, przedmioty i przede wszystkim spryt, by w miarę bezpiecznie wylądować na skale. Nilparinowi udało się sklecić prowizoryczną lotnię, zaś Maekar wykorzystał czar podmuchu wiatru, by wyhamować swój pęd. 
+
+Florio wziął na siebie przeprowadzenie bezpiecznie staruszki przez huśtające się w porywach coraz mocniejszego wiatru łańcuchy. Mario zauważył dwa gryfy, które okazały się oswojone. Bestie nakarmione mięsem z jednej ze skrzyń pozwoliły się dosiąść. W ostatniej chwili, gdyż Florio ześlizgnął się z łańcucha i ostatkiem sił utrzymywał się przed runięciem wraz z przywiązaną do siebie staruszką w bezkresną przepaść. 
+
+W ostatniej chwili, uciekając przed ogarniającym całą przestrzeń sztormem, widząc, jak spadający statek rozbija jedną z platform, cała drużyna już w komplecie przeszła przez krąg teleportacyjny i znalazła się w Piekielnej Kuźni.
+
+
