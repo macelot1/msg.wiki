@@ -37,7 +37,7 @@ Mario i Florio w tym samym czasie znaleźli się w korytarzu wypełnionym magicz
 
 To pozwoliło im na ucieczkę. Gonieni przez stwora odkryli, że korytarz zapętla się, a jedynym wyjściem jest portal, który odkryli na początku. Przeszedłszy przez niego, znaleźli się w Gabinecie.
 
-### Gabinet 1
+### Gabinet
 
 Mario i Florio trafili do gabinetu Fistandii. Składały się na niego dwie sale. W pierwszej na trzech ścianach umieszczono w sumie sześć portali - po dwa na każdej. Dwa były nieaktywne, pozostałe prowadziły do Kryształowej Farmy, Piekielnej Kuźni, Maelstormu oraz Nieskończonej Ciemności. Tym ostatnim przybyli bohaterowie.
 
@@ -63,4 +63,20 @@ Florio wziął na siebie przeprowadzenie bezpiecznie staruszki przez huśtające
 
 W ostatniej chwili, uciekając przed ogarniającym całą przestrzeń sztormem, widząc, jak spadający statek rozbija jedną z platform, cała drużyna już w komplecie przeszła przez krąg teleportacyjny i znalazła się w Piekielnej Kuźni.
 
+### Piekielna Kuźnia i powrót do Gabinetu
 
+Ta przestrzeń znajdowała się w środku wulkanu. Na środku jeziora lawy znajdowała się platforma z wielkim kowadłem i innymi przyrządami oraz narzędziami. Na kuźni znajdował się niedokończony miecz. Drużyna odnalazła także trzy konstrukty: dwie ożywione zbroje i jeden pancerny koszmar. Dzięki staruszce udało się odnaleźć berło, które pozwalało kierować konstruktami. Florio przejął nad nimi kontrolę i nakazał dokończyć prace nad mieczem.
+
+Z Piekielnej Kuźni prowadziły dwa portale - jeden do Farmy Kryształów (którym przybyli bohaterowie) i drugi prowadzący do Gabinetu. Tam też udała się drużyna.
+
+Dzięki berłu udało się aktywować dwa pozostałe kręgi w sali z portalami. Jeden okazał się wyjściem, a drugi prowadził do Doliny. Drużyna zdecydowała się nie opuszczać jeszcze Kostki i przeszła przez portal do Doliny.
+
+### Dolina
+
+Pokryta jasnym lasem dolina, ze spokojnie płynącą przez jej środek rzeką była najbardziej naturalnym z odwiedzonych przez bohaterów części Kostki. Wędrując przez las drużyna odkryła najpierw ślady humanoidów, a jakiś czas potem - ogromną skórę zrzucona przez węża-dusiciela. Znajomość natury pozwoliła Nilparinowi i Maekarowi stwierdzić, że nie jest to rodzaj istoty, która występuje w takim środowisku.
+
+Podążając za śladami humanoidów, drużyna trafiła na chatę, w której mieszkała rodzina orków. 
+
+Gromgorr i Bhovrou oraz ich synowie: Dug i Ozug. Orkowie okazali się nad wyraz łagodnego usposobienia, ugościli bohaterów naparem z ziół i pozwolili odpocząć w swoim domostwie.
+
+Opowiedzieli też, że jako orkowie, podlegają 
