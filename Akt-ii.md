@@ -79,4 +79,42 @@ Podążając za śladami humanoidów, drużyna trafiła na chatę, w której mie
 
 Gromgorr i Bhovrou oraz ich synowie: Dug i Ozug. Orkowie okazali się nad wyraz łagodnego usposobienia, ugościli bohaterów naparem z ziół i pozwolili odpocząć w swoim domostwie.
 
-Opowiedzieli też, że jako orkowie, podlegają 
+Opowiedzieli też, że jako orkowie, odczuwają Piętno Gruumsha - jednookiego boga, stwórcę orków. Przez to orkowie są porywczy, łatwo wpadają w szał, a żądza podbojów jest dla nich nie do odparcia. Gromgorr był kapłanem Gruumsha i wraz z Bhovrou kilkanaście lat temu udało im się - jak się wówczas wydawało - ukraść Kostkę Fistandii. Podobnie jak drużyna, zostali wciągnięci do jej środka. Tam odkryli, że w międzywymiarowej przestrzeni stworzonej przez czarodziejkę, są wolni od Piętna. 
+
+Przekonali ją, by pozwoliła im zamieszkać w Dolinie, gdzie prowadzą spokojne, rodzinne życie. Gromgorr twierdzi, że w Kostce Fistandii kapłani tracą kontakt ze swoimi bóstwami - przez co nie mogą rzucać czarów. 
+
+Sielanka dobiega jednak końca. Do Kostki wdarł się kilka miesięcy temu czarny smok, który stworzył sobie międzywymiarowe leże. Chciwość gada spowodowała, że równowaga Kostki została zaburzona - stąd stabilność tego systemu się chwieje.
+
+### Narada w Gabinecie
+
+Drużyna wraz z Dugiem i Ozugiem wróciła do Gabinetu, gdzie wypili podarowane przez orków mikstury przywrócenia pamięci. Dzięki temu przypomnieli sobie wydarzenia z Cesarza Fal. Miksturę wypiła także staruszka.
+
+Okazała się ona nie Fistandią, ale stworzonym przez nią konstruktem, zawierającym całą wiedzę, którą posiadała czarodziejka w momencie wyruszenia na ostatnią wyprawę. Staruszka zdradziła, że Fistandia odkryła w lasach w okolicach Scardale portal, który prowadził do planu egzystencji emanującego zimnem. Czarodziejka miała nadzieję, że jest to Plan Lodu i że uda jej się jego cząstkę zapętlić i włączyć do Kostki - obok fragmentów Shadowfell (planu cienia) i Feywild (plany fey) oraz planu ognia, powietrza i wody.
+
+Fistandia, wyruszając na ekspedycję, zakładała też możliwość, że jest to portal do Stygii, piątego poziomu Piekła. Ryzyko na to oceniała jako niskie. Relacja bohaterów z ich przygody w [obozowisku Fistandii](https://github.com/macelot1/msg/wiki/Akt-i#posiad%C5%82o%C5%9B%C4%87-fistandii) znalezionym w drodze do Scardale, potwierdziła jednak, że jednak prawda.
+
+Staruszka powiedziała, że słabnięcie czarów, które Fistandia rzucała (czego oznaką może być starzenie się Cesarza Fal albo psująca się posiadłość) świadczy o tym, że mogła przejść przez portal do piekielnego planu i tam utknąć lub wpaść w inne tarapaty.
+
+Co do sytuacji w Kostce, to staruszka ostrzegła, że jeśli smok nie zostanie powstrzymany, to wkrótce Silnik straci możliwość podtrzymywania spójności tych międzywymiarowych przestrzeni i całość ulegnie zniszczeniu. Prawdopodobnym skutkiem będzie wyrzucenie wszystkich istot i przedmiotów, które dostały się do Kostki, w miejscu, w którym znajduje się ona na Planie Materialnym. 
+
+Bohaterowie pamiętają, że ostatnim miejscem, w którym widzieli Kostkę zanim zostali do niej wchłonięci, był pokład tonącego Cesarza Fal.
+
+Drużyna wspomniała także o skrzyni [[Remiego Wittona|Remi Witton]]. Staruszka nie będąc świadoma, że Remi nie żyje, przyjęła ich wyjaśnienia, że bohaterowie działają na jego zlecenie. Mimochodem wspomniała, że stary Witton mocno wierzył w przepowiednię, głoszącą, że jego trzeci syn stanie się silnym władcą.
+
+### Czas decyzji
+
+Staruszka tak podsumowała sytuację drużyny i dylematy przed nią stojące:
+
+_– Walka ze smokiem nie będzie łatwa. Jeśli chcecie do niej stanąć, powinniście zadbać o wszelką pomoc, jaką możecie. Z tego co widzę, to udało Wam się odnaleźć większość magicznych przedmiotów, które Fistandia przechowywała w Kostce. Udało wam się też dokończyć wykuwanie miecza, który przeciw tej bestii może być niezwykle skuteczny._
+
+_– Moja świadomość powoli wygasa, mikstura nie działa zbyt długo, a więź z Fistandią jest za słaba, by to powstrzymać. Konstrukty mogą być pomocne w walce, szczególnie pancerny koszmar. Smok jednak z pewnością wykorzysta swoje leże przeciw wam, a to zaś może zużyć resztki mocy, która została w kryształach Silnika. Niestety jedynie pancerny koszmar jest w stanie w tej chwili przetrwać sztorm, który rozpętał się w Kryształowej Farmie i choć w niewielkim stopniu uzupełnić Silnik._
+
+_– Musicie więc zdecydować, czy wykorzystacie konstrukty w bitwie, licząc, że szybkie rozstrzygnięcie walki na waszą korzyść pozwoli uratować Kostkę przed zniszczeniem, czy też zlecicie pancernemu koszmarowi utrzymywanie Silnika, co da wam trochę więcej czasu, zanim wszystko się zapadnie._
+
+_– Jeśli gryfy przeżyły sztorm i zdołały uciec, to mogły przez warstwę chmur przebić się do Doliny. Być może uda wam się je odnaleźć i skłonić do współpracy._
+
+_– Na koniec orkowie. Gdyby Piętno Gruumsha ich tu dosięgało, to rwaliby się do bitwy. Gromgorr i Bhovrou są już za starzy i za słabi, by walczyć. Ale synowie mogliby stać się wsparciem. Czy jednak zdecydujecie się, by postawić na szali ich życia? Dotychczas zakładali pułapki na zające i polowali na sarny. Urodzeni w Dolinie, nigdy nie zaznali wściekłości ani żądzy mordowania. Jeśli chcecie przekonać ich, by stanęli do walki, musicie do nich przemówić. Możecie zawrzeć z nimi umowę - obietnica za obietnicę. Możecie ich wlać w ich serca chęć walki o własny dom inspirującą przemową. Możecie szukać pragmatycznych argumentów i zaoferować przywództwo. Możecie też pokazać boską moc wiary, której oni nie zaznali, a którą jeden z was, z niezrozumiałych dla mnie względów, nadal posiada._
+
+_– Nie macie za wiele czasu. Każda godzina wyczerpuje moc Kostki. Oczywiście zawsze możecie po prostu odejść. Nie ma żadnej siły, która was powstrzymuje przed powrotem na Plan Materialny. Nie jesteście tu więźniami, nic też nie jesteście nikomu winni. Jeśli chcecie zyskać dozgonną wdzięczność Fistandii i ocalić Gromgorra i jego rodzinę przed okrutnym losem, jaki czeka ich po opuszczeniu tego miejsca - zostańcie i walczcie. Jeśli chcecie iść własną drogą - droga wolna. Czas na decyzję właśnie nadszedł._
+
+...
