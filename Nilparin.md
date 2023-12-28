@@ -15,5 +15,3 @@ Los, przeznaczenie, a może przypadek - sprawiły, że wraz z grupą podobnych s
 
 ## Ważne wydarzenia 
 Po pokonaniu [Psa](https://github.com/macelot1/msg/wiki/Pies) i jego bandy, do Nilparina przemówił [Phenoor](https://github.com/macelot1/msg/wiki/Phenoor): "Wiem czego potrzebujesz. Za długo żyłeś na granicy światów i na granicy tożsamości. Oto stawiam na twojej drodze tych dwóch. Przeprowadź ich przez las. Bądź ich przewodnikiem i obrońcą. Znajdziesz w nich swoją watahę. Krew, którą będziecie przelewać za siebie zwiąże was. I będziesz ich druhem, ich bratem, ich rodziną."
-
-# [Powrót](https://github.com/macelot1/msg/wiki)
