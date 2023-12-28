@@ -27,5 +27,3 @@ W trakcie kolejnej przygody Mario trafił na kult Phenoora w wiosce [Łuki](http
 Jakiś czas później, próbując odzyskać skrzynię z dokumentami [Remiego Wittona](https://github.com/macelot1/msg/wiki/Remi-Witton) ze statku Fistandii, drużyna Mario zwróciła uwagę samego Phenoora. Po raz pierwszy, w dramatycznym momencie bohaterowie i potwór z głębin stanęli oko w oko. Mario sięgnął wzrokiem poza to co materialne i dostrzegł we wnętrzu tej gargantuicznej istoty blask boskiej iskry Qotala. Potwierdziło się więc, że ta abominacja w jakiś sposób przejęła lub uwięziła esencję bóstwa. 
 
 Bard [Florio](https://github.com/macelot1/msg/wiki/Florio) w krytycznym momencie odrzucił próbę zdominowania swojego umysłu przez Phenoora co - ze względu na mentalną i magiczną więź między człowiekiem a jego patronem - otworzyło przez moment szczelinę w psychicznym pancerzu potwora. I przez tę szczelinę Mario dosięgnął promyk boskości Qotala.
-
-# [Powrót](https://github.com/macelot1/msg/wiki)
