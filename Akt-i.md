@@ -75,5 +75,3 @@ Ale gdy życie wędrowców zawisło na włosku, nie było czasu ani możliwości
 
 
 ## Ciąg dalszy: [Akt II](https://github.com/macelot1/msg/wiki/Akt-ii)
-
-# [Powrót](https://github.com/macelot1/msg/wiki)
