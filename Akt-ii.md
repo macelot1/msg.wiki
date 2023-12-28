@@ -62,6 +62,7 @@ Jednocześnie spadający wraz ze statkiem Nilparin i Maekar wykorzystali swoje c
 Florio wziął na siebie przeprowadzenie bezpiecznie staruszki przez huśtające się w porywach coraz mocniejszego wiatru łańcuchy. Mario zauważył dwa gryfy, które okazały się oswojone. Bestie nakarmione mięsem z jednej ze skrzyń pozwoliły się dosiąść. W ostatniej chwili, gdyż Florio ześlizgnął się z łańcucha i ostatkiem sił utrzymywał się przed runięciem wraz z przywiązaną do siebie staruszką w bezkresną przepaść. 
 
 W ostatniej chwili, uciekając przed ogarniającym całą przestrzeń sztormem, widząc, jak spadający statek rozbija jedną z platform, cała drużyna już w komplecie przeszła przez krąg teleportacyjny i znalazła się w Piekielnej Kuźni.
+![](https://github.com/macelot1/msg/blob/main/farma%20krysztalow.jpg)
 
 ### Piekielna Kuźnia i powrót do Gabinetu
 
