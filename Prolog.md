@@ -37,5 +37,3 @@ Rapona została przez Sh'eenaz i jej wojowników uszkodzona, a w kadłubie morza
 Jednak zamiast niego – przemówił Phenoor. Każdy z trzech bohaterów usłyszał inną obietnicę, sięgającą najgłębszych pragnień – w zamian za wierność dla tej nieznanej, choć niewątpliwie potężnej istoty. Rozważając w duszy te propozycje, drużyna ruszyła w dalszą drogę – na przełaj przez puszczę, w kierunku Scardale.
 
 ## Ciąg dalszy: [Akt I](https://github.com/macelot1/msg/wiki/Akt-i)
-
-# [Powrót](https://github.com/macelot1/msg/wiki)
