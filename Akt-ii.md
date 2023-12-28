@@ -1,7 +1,20 @@
 ## Cesarz Fal
 
-Drużyna rozpoczęła przeszukiwanie statku Fistandii od pokładu. 
+Drużyna rozpoczęła przeszukiwanie statku Fistandii od pokładu. Bohaterowie walczyli z Kuo-toa i wielkimi krabami. Na dolnym pokładzie spotkali Sh'eenaz - morzanka została jednak przemieniona przez wpływ Phenoora i stała się merrowem - potężnym wynaturzeniem. Kiedyś walczyła z kultem, teraz stała się jego kapłanką. 
 
+Drużyna pokonała Sh'eenaz, ale przez jej martwe ciało przemówił Phenoor, który ponownie wezwał Nilparina, Mario i przede wszystkim Florio do posłuszeństwa. Ci odmówili, co wprawiło go we wściekłość.
+
+Bohaterowie zeszli do zalanej wodą ładowni, gdzie znaleźli magiczny sześcian - Kostkę Fistandii - oraz szczelnie zamkniętą skrzynię z herbem Wittonów. W tym momencie [[Phenoor|Phenoor]], tym razem już we własnej fizycznej postaci, zaatakował Cesarza Fal, próbując dosięgnąć bohaterów i zatopić statek.
+
+Szaleńcza ucieczka z ładowni, przez dolny pokład, kapitańską kajutę aż na górny pokład nieomal kosztowała życie drużynę, udało się jednak wydostać razem z Kostką i skrzynią. Tu jednak przyszło drużynie stanąć oko w oko z Phenoorem. Wyłaniające się z wody czarne cielsko, lśniło w świetle księżyca od śluzu, a wijące się macki przyprawiały o szaleństwo. Drużyna widziała troje gorejących na czerwono oczu i okrągłą, wypełnioną kręgami zębów paszczę.
+
+Tego, co się wydarzyło potem bohaterowie przez dłuższy czas nie pamiętali.
+
+Phenoor postanowił jeszcze raz sięgnąć do umysłów osób, które uważał za swoje sługi. Wówczas [[Mario|Mario]] sięgnął wzrokiem poza to co materialne i dostrzegł we wnętrzu tej gargantuicznej istoty blask boskiej iskry [[Qotala|Qotal]]. Potwierdziło się więc, że ta abominacja w jakiś sposób przejęła lub uwięziła esencję bóstwa.
+
+Bard [Florio](https://github.com/macelot1/msg/wiki/Florio) w krytycznym momencie odrzucił próbę zdominowania swojego umysłu przez Phenoora co - ze względu na mentalną i magiczną więź między człowiekiem a jego patronem - otworzyło przez moment szczelinę w psychicznym pancerzu potwora. I przez tę szczelinę Mario dosięgnął promyk boskości Qotala.
+
+Psionicznej presji nie zdołał się oprzeć [[Nilparin|Nilparin]]. Łowca stracił kontrolę nad własnymi decyzjami i kierowany wolą Phenoora wyjął miecz i z wściekłością ciął nim Florio. Ostrze mocno zraniło barda, ale trafiło również w Kostkę Fistandii, przez co uruchomiło jej mechanizm obronny. W następnej chwili stojący w pobliżu bohaterowie zostali magicznie wyrwani z Planu Materialnego i przeniesieni do Karczmy, gdzie pozbawieni pamięci ostatnich minut przed tym zdarzeniem zajęli się leczeniem ran, odzyskiwaniem sił i piciem Stoutlagera.
 
 ## W Kostce Fistandii
 
