@@ -10,6 +10,8 @@ Remi Witton, człowiek mądry i bywały w świecie, zaproponował władzom miejs
 
 Umowa okazała się korzystna dla wszystkich. Remi szybko zaczął się bogacić, a kanały - udrożoniono. Remi wykorzystał do tego celu siły natury. Zlecił grupie poszukiwaczy przygód schwytanie kilku pełzaczy ścierwojadów - żywiących się padliną i innymi odpadami stworów. Witton wypuścił je do kanałów, a one zrobiły resztę - po kilku miesiącach oczyściły podziemne tunele z nadmiaru nieczystości i od tego czasu poziom ogólnej higieny w mieście wzrósł.
 
+![Pełzacz ścierwojad](https://github.com/macelot1/msg/blob/main/carrion.png)
+
 Pozwoliło to Remiemu Wittonowi zakupić od miasta opuszczone tereny po miejskim zamku, gdzie po solidnym remoncie - zbudował siedzibę swojego rodu.
 
 Remi Witton zginął zamordowany przez swoje dzieci, które liczyły na to, że odziedziczą majątek.
