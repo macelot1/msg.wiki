@@ -38,3 +38,5 @@ Od tego, w czyje ręce trafi kufer z dokumentami, zależy równowaga sił w Scar
 
 Konstrukt [[Fistandii|Fistandia]], którego bohaterowie spotkali w [Kostce Fistandii](https://github.com/macelot1/msg/wiki/Akt-ii#narada-w-gabinecie), zdradził, że Remi Witton miał obsesję na punkcie przepowiedni, że jego trzeci syn zostanie silnym władcą. Zgodnie z przekazem staruszki, żona Remiego po urodzeniu trojga dzieci nie była już w stanie zajść w kolejną ciążę, ale Witton nie ustępował w wysiłkach. Szukał pomocy u Fistandii, licząc, że pomoże jej wiedza i magia, utrzymywał także kontakty z kręgiem druidów z okolicznych lasów.
 
+Zainteresowania badawcze Remiego z młodości, wraz z upływem lat przekształcały się w coraz mroczniejsze skłonności do okultyzmu i rytualizmu.
+
