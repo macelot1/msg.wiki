@@ -131,4 +131,14 @@ _– Na koniec orkowie. Gdyby Piętno Gruumsha ich tu dosięgało, to rwaliby si
 
 _– Nie macie za wiele czasu. Każda godzina wyczerpuje moc Kostki. Oczywiście zawsze możecie po prostu odejść. Nie ma żadnej siły, która was powstrzymuje przed powrotem na Plan Materialny. Nie jesteście tu więźniami, nic też nie jesteście nikomu winni. Jeśli chcecie zyskać dozgonną wdzięczność Fistandii i ocalić Gromgorra i jego rodzinę przed okrutnym losem, jaki czeka ich po opuszczeniu tego miejsca - zostańcie i walczcie. Jeśli chcecie iść własną drogą - droga wolna. Czas na decyzję właśnie nadszedł._
 
+### Walka ze smokiem
+
+Drużyna zdecydowała, że postawi wszystko na jedną kartę. Po długiej naradzie zdecydowała, że wszystkie trzy konstrukty i obaj młodzi orkowie pójdą walczyć.
+
+Bohaterowie zaczaili się przy wejściu do smoczego leża, które okazało się kolejnym portalem. Dzięki berłu kontroli udało się im zdezaktywować ten portal, co zwróciło uwagę smoka, który wówczas przebywał w swojej przestrzeni. Zajęło mu chwilę, by od środka ponownie aktywować przejście. Kiedy wściekły stwór wychylił się przez międzywymiarowy portal, przywitały go ciosy od zaczajonych wokół bohaterów i ich sprzymierzeńców.
+
+Otrzymawszy kilka ran, smok wycofał się do swojego leża. Tam jednak, w mrocznych, wilgotnych i cuchnących zgnilizną przejściach, drużyna skoncentrowała swoje ataki z brutalną efektywnością. Ta walka nie zapisze się w balladach jako epicki pojedynek - otoczony chmarą przyzwanych przez Maekara nietoperzy, atakowany przez konstrukty, otoczony magiczną ciemnością smok był raz po raz raniony przez kule ognia. Ostateczny cios zadały gadowi odłamki lodowego sztyletu - cielsko smoka było jednak ukryte przed wzrokiem walczących.
+
+Śmierć potężnego wroga sprawiła, że i tak znajdująca się na skraju stabilności międzywymiarowa kieszeń, którą smok obrał za swoją siedzibę, eksplodowała, wyrzucając bohaterów na zewnątrz. 
+
 ...
