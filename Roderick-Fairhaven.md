@@ -1,3 +1,5 @@
+![Roderick Fairhaven](https://github.com/macelot1/msg/blob/main/roderick.jpg)
+
 Wchodząc do wielkiego świątyni Waukeen w Scardale, zwraca twoją uwagę imponująca postać. Wysoki Roderick Fairhaven emanuje powagą, jego złoto obszyte szaty mienią się w świetle świec. Jego ostry wzrok zdradza nieugiętą determinację.
 
 Roderick Fairhaven jest najwyższym kapłanem świątyni Waukeen w tętniącym życiem mieście Scardale. Znany ze swojej znajomości biznesu i umiejętności negocjacyjnych, uczynił ze świątyni kwitnące centrum handlu. 
