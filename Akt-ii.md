@@ -141,4 +141,4 @@ Otrzymawszy kilka ran, smok wycofał się do swojego leża. Tam jednak, w mroczn
 
 Śmierć potężnego wroga sprawiła, że i tak znajdująca się na skraju stabilności międzywymiarowa kieszeń, którą smok obrał za swoją siedzibę, eksplodowała, wyrzucając bohaterów na zewnątrz. 
 
-### Ciąg dalszy: [[Akt III|Akt III]]
+## Ciąg dalszy: [[Akt III|Akt III]]
