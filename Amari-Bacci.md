@@ -1,4 +1,4 @@
-[https://github.com/macelot1/msg/blob/main/bacci.jpg](Znak handlowy Bacci)!
+![Znak handlowy Bacci](https://github.com/macelot1/msg/blob/main/bacci.jpg)
 
 Amari Bacci jest krasnoludzkim kupcem, który prowadzi firmę specjalizującą się w handlu magicznymi przedmiotami, zdobytymi przez poszukiwaczy przygód. Za siedzibę wybrał Scardale, choć przedstawiciele jego kompanii kupieckiej mają swoje sklepy w wielu miastach w tej części wybrzeża Morza Spadających Gwiazd. Niektórzy prowadzą także wysunięte faktorie w mniej cywilizowanych rejonach. 
 
