@@ -4,6 +4,7 @@
 ### [Prolog](https://github.com/macelot1/msg/wiki/Prolog)
 ### [Akt I](https://github.com/macelot1/msg/wiki/Akt-i)
 ### [Akt II](https://github.com/macelot1/msg/wiki/Akt-ii)
+###[[Akt III|Akt III]]
 ## Dramatis Personae
 ### Bohaterowie
 #### [Nilparin](https://github.com/macelot1/msg/wiki/Nilparin)
