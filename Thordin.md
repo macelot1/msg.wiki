@@ -1,0 +1,5 @@
+Thordin Kamiennymłot jest szanowanym członkiem [[Rady Miasta|Rada Miasta]], nadzorującym wszystkie gildie w tętniącym życiem mieście Scardale. Pomimo swojej jowialnej postawy i serdecznego śmiechu, Thordin jest znany ze swojego niezachwianego przywiązania do zasad uczciwości i sprawiedliwości, co czyni go szanowaną postacią wśród kupców i rzemieślników.
+
+Na swój urząd w Radzie Thordin został wybrany po przejęciu kontroli nad rzemieślniczą częścią miasta przez Zentharimów. Choć nie obnosi się z sympatią do Czarnej Sieci, to nie kryje się także z tym, że wspiera ich dążenia do zwiększania wpływów w Scardale. Czy wynika to z jego osobistych przekonań, czy też z oportunizmu - nie wiadomo. 
+
+Broda Thordina jest misternie spleciona i ozdobiona małymi kamieniami szlachetnymi, co przyciąga wzrok wszystkich, którzy go spotykają. Jego donośny śmiech odbija się echem w komnatach Rady i często jest słyszany wśród straganów na rynku. Jowialny sposób bycia stanowi kontrast dla jego bystrego, wyrachowanego spojrzenia.
