@@ -28,6 +28,6 @@ W trakcie biesiady Maekara i Nilparina zaczepił bogato wyglądający krasnoludz
 
 Późnym wieczorem cała drużyna zebrała się w posiadłości Wittonów, gdzie wraz z Archerem, Gotthardem, Gubbim von Teck omówili sytuację i podsumowali ostatnie wydarzenia.
 
+### Dzień rozprawy
 
-### Rozprawa przed Radą Miejską
-
+Następnego dnia drużynie udało się rozstrzygnąć dwie ważne sprawy zanim 
