@@ -6,4 +6,8 @@ Druid postanowił przeprowadzić małe dochodzenie. Zaczął rozpytywać mieszka
 
 Jakiś czas później, gdy drużyna planowała akcję ratowania kapłanki [[Aravy|Arava]] z podziemi świątyni, Archer wyjaśnił, że Boblin zrobił to "dla żartu". Maekar dostrzegł jednak, że zarówno Archer, jaki i stojący obok niego Boblin zachowywali się nieswojo w czasie tej wymiany zdań.
 
-Maekar nie odpuścił śledztwa i idąc za radą [[Martensa|Martens]] 
+Maekar nie odpuścił śledztwa i idąc za radą [[Martensa|Martens]], zaopatrzony we flaszkę gnomiej gorzałki, postanowił odbyć szczerą rozmowę z Gubbim. Pod wpływem swojego ulubionego trunku majordomus wyjawił druidowi historię ostatnich lat [[Remiego Wittona|Remi Witton]].
+
+Wszystko miało się zacząć od tego, że wiele lat temu Remi, eksplorując zapuszczone jeszcze kanały pod miastem, natrafił na starożytne korytarze, które powstały setki, jeśli nie tysiąclecia przed tym, zanim u ujścia Ashaby wyrosło Scardale. Od tego czasu domowników Wittona zaczęły nawiedzać sny - a w nich każdy słyszał słowa w nieznanym, ale budzącym niepokój języku.
+
+Po tym, jak 
