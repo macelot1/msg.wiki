@@ -30,4 +30,9 @@ Późnym wieczorem cała drużyna zebrała się w posiadłości Wittonów, gdzie
 
 ### Dzień rozprawy
 
-Następnego dnia drużynie udało się rozstrzygnąć dwie ważne sprawy zanim 
+Następnego dnia drużynie udało się rozstrzygnąć dwie ważne i to jeszcze przed obiadem. Najpierw rezydencję odwiedziła Vex - półorczyca i kapitan statku, którym drużyna popłynęła w poszukiwaniu Cesarza Fal. Oczekiwała ona rozliczenia się bohaterów z umówionej stawki, czyli trzeciej części znalezionych kosztowności. Po krótkich negocjacjach udało się znaleźć satysfakcjonujące obie strony rozwiązanie w postaci kilku klejnotów.
+
+Niedługo potem Gotthard przyszedł z propozycją od Vaugaka, by zrujnowaną gospodę po prostu od niego odkupić. Za siedem tysięcy złotych monet nieruchomość zmieniła właściciela. Były już karczmarz odetchnął z ulgą, gdyż uwolniony od ciężaru prowadzenia przybytku mógł wrócić na szlak przygody. Z kolei gospodynie rezydencji Wittonów, pod przewodnictwem ochmistrzyni Hilde (?) podjęły się prowadzenia codziennej działalności nowym lokalu - gdy tylko zostanie on przywrócony do sprawności.
+
+Dzień można byłoby uznać za perfekcyjny, gdyby poranku nie zmąciło Maekarowi [[dziwne wydarzenie|Przeszłość niech zostanie w przeszłośći]].
+ 
