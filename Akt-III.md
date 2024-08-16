@@ -34,5 +34,19 @@ Następnego dnia drużynie udało się rozstrzygnąć dwie ważne i to jeszcze p
 
 Niedługo potem Gotthard przyszedł z propozycją od Vaugaka, by zrujnowaną gospodę po prostu od niego odkupić. Za siedem tysięcy złotych monet nieruchomość zmieniła właściciela. Były już karczmarz odetchnął z ulgą, gdyż uwolniony od ciężaru prowadzenia przybytku mógł wrócić na szlak przygody. Z kolei gospodynie rezydencji Wittonów, pod przewodnictwem ochmistrzyni Hilde (?) podjęły się prowadzenia codziennej działalności nowym lokalu - gdy tylko zostanie on przywrócony do sprawności.
 
-Dzień można byłoby uznać za perfekcyjny, gdyby poranku nie zmąciło Maekarowi [[dziwne wydarzenie|Przeszłość niech zostanie w przeszłośći]].
+Dzień można byłoby uznać za perfekcyjny, gdyby poranku nie zmąciło Maekarowi [[dziwne wydarzenie|Przeszłość niech zostanie w przeszłości]]. Dalsza część dnia upłynęła drużynie na załatwianiu sprawunków w mieście. Na ulicy Pięknej u jubilera Gabegsa Uhla, Maekar spieniężył kosztowności zdobyte w trakcie ostatnich przygód. Gnom, który prowadził ten sklep, nie mógł odmówić okazji do rozpromowania swojego przedsiębiorstwa - a już za chwilę Maekar pozował do szkicu przez lokalem Uhla.
+
+Sielankę przerwało jednak konieczność uporania się z przedziwnym, energetycznym stworem, w którego zamieniła się księga, kupiona na targu przez Florio. Po krótkiej potyczce i postawieniu barda na nogi, drużyna postanowiła zgłosić reklamację u podejrzanych kupców. Pościg ulicami i dachami Scardale zakończył się bez powodzenia. Zagoniona w ślepy, wydawało się, zaułek para handlarzy zamieniła się w szakale i przecisnęła się przez wylot miejskich kanałów. 
+
+Maekar i Nilparin udali się jeszcze do siedziby Amariego Bacci. Krasnoludzki kupiec, właściciel kompanii zajmującej się handlem magicznymi przedmiotami, miał zlecenie dla zdobywającej sławę w mieście drużyny. Jeden z zespołów magów, w których projekty Bacci inwestuje, od dwóch tygodni nie daje znaku życia. Potrzeba, by sprawę zbadały osoby, które potrafią zachować dyskrecję, a jednocześnie nie jest im obce poradzenie sobie z... nieprzewidzianymi trudnościami. Gdyby takie zaszły, oczywiście. 
+
+Bohaterowie obiecali, że podejmą się zadania. Stawkę wyznaczono na 500 złotych monet - za zbadanie sprawy i zdanie raportu. Kwota może wzrosnąć, jeśli drużynie udałoby się dostarczyć dodatkowe i wartościowe informacje lub obiekty. Kontrakt strony zatwierdziły, wrzucając symboliczną monetę do ołtarzyka Waukeen, bogini kupców.
+
+Po powrocie do posiadłości Wittonów, drużyna zdecydowała jednak, że priorytetem ich działań jest pomoc w uwolnieniu Floria spod wpływu Phenoora. A jedyną osobą, która mogłaby w tym pomóc, jest kapłanka Arava, która jest przetrzymywana przez kultystów w podziemiach świątyni - do niedawna jeszcze Qotala.
+
+Archer przekazał drużynie, że teoretycznie możliwe jest dostanie się bezpośrednio do piwnic świątyni przez starożytne korytarze, które odkrył Remi Witton. Nestor rodu opisał je jednak jako niezwykle niebezpieczne i zamurował wejście do nich. Drużyna postanowiła jednak zaryzykować.
+
+### Na ratunek Aravie
+
+
  
