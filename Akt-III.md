@@ -44,9 +44,10 @@ Bohaterowie obiecali, że podejmą się zadania. Stawkę wyznaczono na 500 złot
 
 Po powrocie do posiadłości Wittonów, drużyna zdecydowała jednak, że priorytetem ich działań jest pomoc w uwolnieniu Floria spod wpływu Phenoora. A jedyną osobą, która mogłaby w tym pomóc, jest kapłanka Arava, która jest przetrzymywana przez kultystów w podziemiach świątyni - do niedawna jeszcze Qotala.
 
-Archer przekazał drużynie, że teoretycznie możliwe jest dostanie się bezpośrednio do piwnic świątyni przez starożytne korytarze, które odkrył Remi Witton. Nestor rodu opisał je jednak jako niezwykle niebezpieczne i zamurował wejście do nich. Drużyna postanowiła jednak zaryzykować.
+Archer przekazał drużynie, że teoretycznie możliwe jest dostanie się bezpośrednio do piwnic świątyni przez [[starożytne korytarze|Starożytne korytarze]], które odkrył Remi Witton. Nestor rodu opisał je jednak jako niezwykle niebezpieczne i zamurował wejście do nich. Drużyna postanowiła jednak zaryzykować.
 
-### Na ratunek Aravie
+## Na ratunek Aravie
 
+Drużyna zeszła do kanałów i odnalazła wejście do niższego poziomu lochów, zgodnie z tym, co na swoich mapach oznaczył Remi. Po usunięciu kilku cegieł bohaterowie zeszli do korytarzy, które wyraźnie odróżniały się od kanałów. Ściany wykonane z czarnego kamienia, sklepienie ostrołukowe, sporo zdobień na żebrowanych ścianach i sufitach. Drużyna rozpoczęła eksplorację od rozdzielenia się. 
 
- 
+Nilparin przeszedł zalanym korytarzem, mijając sarkofagi ozdobione zniszczonymi przez czas i wodę rzeźbami smukłych wojowników w zbrojach. Odkrył także 
