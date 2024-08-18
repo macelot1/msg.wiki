@@ -12,7 +12,7 @@ Pokonawszy boga morderstwa Bhaala, poszukiwacz przygód imieniem Cyric został w
 
 Od tego czasu przetasowań w panteonie było wiele. Lista bóstw jest np. [tutaj](https://www.dndbeyond.com/sources/basic-rules/appendix-b-gods-of-the-multiverse#DeitiesoftheForgottenRealms). Szczegóły trzeba sobie googlować, albo przeglądać [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Main_Page).
 
-Zapomniane Krainy to tysiące miast i osad, setki królestw, księstw i plemion. Nie sposób wszystkich opisać z ich legendami, władcami i mieszkańcami. Całą mapę można obejrzeć [tutaj](https://static.wikia.nocookie.net/baldursgategame/images/2/26/Faerun_Map.jpg/revision/latest?cb=20120229174510).
+Zapomniane Krainy to tysiące miast i osad, setki królestw, księstw i plemion. Nie sposób wszystkich opisać z ich legendami, władcami i mieszkańcami. Całą mapę można obejrzeć [tutaj](https://www.reddit.com/r/dndmaps/comments/ucc8jr/wotc_3rd_edition_faerun_map/#lightbox).
 
 ![](https://github.com/macelot1/msg/blob/main/frmsg.png)
 
