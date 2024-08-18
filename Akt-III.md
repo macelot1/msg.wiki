@@ -62,4 +62,4 @@ Złamawszy magiczną pieczęć, łowca i druid otworzyli kamienne przejście. Ok
 
 Na ostatnich gobelinach uwieczniono zaś, jak Qotal w swojej ludzkiej postaci wsiada na łódź i odpływa w kierunku wschodzącego słońca. Ten obraz doczekał się uzupełnienia przez wyznawców Phenoora -  czerwoną farbą domalowano wielką paszczę, która od dołu pożera łódź z bóstwem, a ostatnim akcentem stał się symbol oka wśród fal.
 
-![](symbol.jpg)
+![](https://github.com/macelot1/msg/blob/main/symbol.jpg)
