@@ -32,5 +32,5 @@
 ## Kategoria rezydualna
 #### [[Rada Miasta|Rada Miasta]]
 #### [Radość Pozawymiarowych Przestrzeni](https://github.com/macelot1/msg/wiki/Rado%C5%9B%C4%87-Pozawymiarowych-Przestrzeni)
-#### [Dziennik Kapitański](https://github.com/macelot1/msg/wiki/Dziennik_kapitanski)
+#### [[Dziennik Kapitański|Dziennik Kapitański]]
 #### [[Kostka Fistandii|Kostka Fistandii]]
