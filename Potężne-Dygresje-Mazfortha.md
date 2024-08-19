@@ -22,3 +22,5 @@ W innym eseju Mazforth przytaczał opinię, że niektórzy uczeni uważają, iż
 
 Nie dane było jednak Floriowi zapoznać się z całością przemyśleń autora na tematy różne, gdyż po pobieżnym przekartkowaniu księgi... w niespodziewanej eksplozji energii zamieniła się ona w... ciężko właściwie jednoznacznie określić - w co. W pewnym momencie zamiast trzymanego w rękach oprawionego w skórę tomu, przed Floriem zmaterializowała się metrowej średnicy kula czystej energii. I choć jej natura była tajemnicą, to od razu można było poznać, że ta błyskająca wyładowaniami na wszystkie strony sfera jest wściekła.
 
+...
+
