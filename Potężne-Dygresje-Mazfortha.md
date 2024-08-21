@@ -2,7 +2,7 @@
 
 Florio zastanawiał się, jak to się właściwie dzieje, że z całej drużyny to właśnie Maekar - druid, który przecież skupia się na zachowaniu równowagi w przyrodzie, który dobra doczesne i zdobycze cywilizacji ma w pogardzie, który szuka jedności z naturą - raz po raz kończy z najpełniejszą sakiewką po kolejnych przygodach drużyny.
 
-Pozazdrościwszy nieco Maekarowi, który tym razem spieniężył worek kosztowności u gnoma jubilera, a do tego został twarzą jakiejś akcji reklamowej - bard przejrzał swój plecak, szukając wartościowych artefaktów, które mógłby wymienić na złoto. Za najcenniejszy dobytek uznał [[kapitański dziennik, który zdobył na (obecnie) wraku Cesarza Fal, okręcie czarodziejki [[Fistandii|Fistandia]].
+Pozazdrościwszy nieco Maekarowi, który tym razem spieniężył worek kosztowności u gnoma jubilera, a do tego został twarzą jakiejś akcji reklamowej - bard przejrzał swój plecak, szukając wartościowych artefaktów, które mógłby wymienić na złoto. Za najcenniejszy dobytek uznał [[kapitański dziennik|Dziennnik Kapitański]], który zdobył na (obecnie) wraku Cesarza Fal, okręcie czarodziejki [[Fistandii|Fistandia]].
 
 Na szczęście na głównym targu Scardale można znaleźć kupców handlujących właściwie wszystkim. Florio odszukał więc i kram z książkami. Tam wymienił Dziennik za kilkanaście złotych monet i niezwykle interesująco zapowiadającą się księgę - "Potężne Dygresje Mazfortha".
 
@@ -22,5 +22,6 @@ W innym eseju Mazforth przytaczał opinię, że niektórzy uczeni uważają, iż
 
 Nie dane było jednak Floriowi zapoznać się z całością przemyśleń autora na tematy różne, gdyż po pobieżnym przekartkowaniu księgi... w niespodziewanej eksplozji energii zamieniła się ona w... ciężko właściwie jednoznacznie określić - w co. W pewnym momencie zamiast trzymanego w rękach oprawionego w skórę tomu, przed Floriem zmaterializowała się metrowej średnicy kula czystej energii. I choć jej natura była tajemnicą, to od razu można było poznać, że ta błyskająca wyładowaniami na wszystkie strony sfera jest wściekła.
 
-...
+Po krótkiej, acz intensywnej walce, drużyna zniszczyła dziwnego, wysysającego energię życiową stwora. Doprowadziwszy Florio do stanu używalności (został on bowiem dwukrotnie powalony w czasie potyczki), bohaterowie postanowiła zgłosić reklamację u podejrzanych kupców. Jednak gdy ci ich tylko zobaczyli, rzucili się do ucieczki. Pościg ulicami i dachami Scardale zakończył się bez powodzenia. Zagoniona w ślepy, wydawało się, zaułek para handlarzy, przemieniła się w szakale i ukryła w kanałach.
 
+Kim byli kupcy książek? Dlaczego sprzedali Floriowi książkę, która zamieniła się w stwora? Być może kiedyś sprawę uda się wyjaśnić.
