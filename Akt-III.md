@@ -80,4 +80,14 @@ Po powrocie do rezydencji Wittonów, Arava opowiedziała o swoich przeżyciach. 
 
 Wszystko zmieniło się, gdy została uratowana przez drużynę. Wówczas drakonka poczuła ponownie delikatną więź z tak dobrze znaną boskością. Początkowo jednak nie mogła zidentyfikować jej źródła. Rankiem następnego dnia Mario usłyszał w swojej głowie jakby szept modlitwy i melodię dobrze znanego hymnu do Pierzastego Węża. Zdecydował się do tych modłów przyłączyć. Chwilę później Arava, która wyszła ze swojego pokoju, oznajmiła, że znowu czuje w sobie moc.
 
-Mario opowiedział jej o tym, co sam przeżył rano. Doświadczona kapłanka domyśliła się, że to Mario jest tym, który wysłuchał jej modlitwy. Wyjaśniła mu, że w momencie, gdy na [statku Fistandii, podczas spotkania z Phenoorem](https://github.com/macelot1/msg/wiki/Akt-ii#cesarz-fal), Mario dostrzegł boską iskrę Qotala, część mocy bóstwa musiała związać się z jego duszą.
+Mario opowiedział jej o tym, co sam przeżył rano. Doświadczona kapłanka domyśliła się, że to Mario jest tym, który wysłuchał jej modlitwy. Wyjaśniła mu, że w momencie, gdy na [statku Fistandii, podczas spotkania z Phenoorem](https://github.com/macelot1/msg/wiki/Akt-ii#cesarz-fal), Mario dostrzegł boską iskrę Qotala, część mocy bóstwa musiała związać się z jego duszą. 
+
+### W przytułku
+
+Maekar postanowił, wbrew ostrzeżeniom, drążyć sprawę "trzeciego syna" Remiego Wittona. Dzięki uzyskanym wskazówkom, skierował się (a wraz z nim reszta drużyny) do przytułku dla sierot, prowadzonego przez [[Ciocię Helę|Ciocia Hela]]. Zaprowadził ich na miejsce Boblin, który wyznał, że sam wychował się w tym sierocińcu, zanim przygarnął go do siebie Remi Witton. 
+
+Niezwykle ponury budynek zamieszkuje kilkudziesięcioro dzieci wszelkich ras - choć przewagę mają najmłodsi przedstawiciele tych najmniej akceptowanych - a więc gobliniątka, półorczątka czy małe diabelstwa. Wewnątrz drużyna nie napotkała wesołego harmidru dziecięcych zabaw. Wychowankowie siedzieli w grupkach, zajmując się w ciszy swoimi sprawami. Porządku pilnowały wyraźnie zmęczone i posępne opiekunki, położne i służki. Do jednej z nich bohaterowie się zwrócili z pytaniami.
+
+Niezręcznie przeprowadzona rozmowa jedynie zantagonizowała starszą kobietę, która choć początkowo wyraźnie zszokowała się kopytami Maekara, to szybko przyjęła defensywną postawę, twierdząc, że nie pamięta już nic z wydarzeń w domu Wittonów - choć pomagała wówczas w porodzie żony Remiego i (według relacji Gubbiego) to ona zabrała to, co się urodziło.
+
+Rozmowę
