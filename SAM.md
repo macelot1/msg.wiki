@@ -17,3 +17,5 @@ W bibliotece bohaterowie odnaleźli mnóstwo ksiąg o pustych stronnicach i jede
 ![](https://github.com/macelot1/msg/blob/main/dziennikSAM1.png)
 ![](https://github.com/macelot1/msg/blob/main/dziennikSAM2.png)
 ![](https://github.com/macelot1/msg/blob/main/dziennikSAM3.png)
+
+SAM mgliście wyjaśniła, że jeden z t
