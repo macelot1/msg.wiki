@@ -91,3 +91,9 @@ Niezwykle ponury budynek zamieszkuje kilkudziesięcioro dzieci wszelkich ras - c
 Niezręcznie przeprowadzona rozmowa jedynie zantagonizowała starszą kobietę, która choć początkowo wyraźnie zszokowała się kopytami Maekara, to szybko przyjęła defensywną postawę, twierdząc, że nie pamięta już nic z wydarzeń w domu Wittonów - choć pomagała wówczas w porodzie żony Remiego i (według relacji Gubbiego) to ona zabrała to, co się urodziło.
 
 Rozmowę ze starszą położną przerwała wysoka, siwa kobieta o wyniosłej, surowej twarzy. Ciocia Hela przywitała Boblina i zaprosiła drużynę do swojego gabinetu. Tam opowiedziała o tym, że od lat prowadzi ten przytułek dla porzuconych, osieroconych i ogólnie - niechcianych dzieci. Poprosiła Maekara, by ten odwiedził druidów, którzy mieszkają w lasach na północny zachód od Scardale, na granicy puszczy Cormanthor. Ponoć potrzebują oni pomocy w jakiejś sprawie i dlatego zwrócili się o przysługę do Cioci Heli. Jeśli bohaterowie w jej imieniu zajmą się tą sprawą, to Ciocia Hela w zamian odpowie na pytania Maekara następnym razem, gdy się spotkają.
+
+Opuszczając przytułek, Florio zostawił garść miedziaków jako datek, zaś Maekar w tajemnicy przed resztą drużyny sypnął hojnie złotem.
+
+### Warsztat, który słucha
+
+Po powrocie na gwarną ulicę bohaterowie odczuli, jakby otrząsnęli się z jakiegoś ponurego snu i ponownie trafili do świata emocji i kolorów. Skierowali się do siedziby [[Bacci|Amari Bacci]], by uzyskać więcej informacji na temat zadania, którego się podjęli. Krasnoludzki przedsiębiorca przyjął ich grzecznie i wyjaśnił, że chce, by drużyna dyskretnie zbadała, dlaczego magowie, którzy prowadzą magiczne laboratorium, nie odzywają się do swojego mocodawcy. Znając szczegóły zlecenia, bohaterowie wyruszyli ze Scardale na spotkanie [[Strukturalnej Asystentki Magicznej|SAM]].
