@@ -2,8 +2,8 @@
 
 ## Historia
 ### [[Prolog|Prolog]]
-### [Akt I](https://github.com/macelot1/msg/wiki/Akt I)
-### [Akt II](https://github.com/macelot1/msg/wiki/Akt II)
+### [[Akt I|Akt I]]
+### [[Akt II|Akt II]]
 ### [[Akt III|Akt III]]
 ## Dramatis Personae
 ### Bohaterowie
