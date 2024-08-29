@@ -90,4 +90,4 @@ Niezwykle ponury budynek zamieszkuje kilkudziesięcioro dzieci wszelkich ras - c
 
 Niezręcznie przeprowadzona rozmowa jedynie zantagonizowała starszą kobietę, która choć początkowo wyraźnie zszokowała się kopytami Maekara, to szybko przyjęła defensywną postawę, twierdząc, że nie pamięta już nic z wydarzeń w domu Wittonów - choć pomagała wówczas w porodzie żony Remiego i (według relacji Gubbiego) to ona zabrała to, co się urodziło.
 
-Rozmowę
+Rozmowę ze starszą położną przerwała wysoka, siwa kobieta o wyniosłej, surowej twarzy. Ciocia Hela przywitała Boblina i zaprosiła drużynę do swojego gabinetu. Tam opowiedziała o tym, że od lat prowadzi ten przytułek dla porzuconych, osieroconych i ogólnie - niechcianych dzieci. Poprosiła Maekara, by ten odwiedził druidów, którzy mieszkają w lasach na północny zachód od Scardale, na granicy puszczy Cormanthor. Ponoć potrzebują oni pomocy w jakiejś sprawie i dlatego zwrócili się o przysługę do Cioci Heli. Jeśli bohaterowie w jej imieniu zajmą się tą sprawą, to Ciocia Hela w zamian odpowie na pytania Maekara następnym razem, gdy się spotkają.
