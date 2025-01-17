@@ -97,3 +97,29 @@ Opuszczając przytułek, Florio zostawił garść miedziaków jako datek, zaś M
 ### Warsztat, który słucha
 
 Po powrocie na gwarną ulicę bohaterowie odczuli, jakby otrząsnęli się z jakiegoś ponurego snu i ponownie trafili do świata emocji i kolorów. Skierowali się do siedziby [[Bacci|Amari Bacci]], by uzyskać więcej informacji na temat zadania, którego się podjęli. Krasnoludzki przedsiębiorca przyjął ich grzecznie i wyjaśnił, że chce, by drużyna dyskretnie zbadała, dlaczego magowie, którzy prowadzą magiczne laboratorium, nie odzywają się do swojego mocodawcy. Znając szczegóły zlecenia, bohaterowie wyruszyli ze Scardale na spotkanie [[Strukturalnej Asystentki Magicznej|SAM]].
+
+Warsztat był położony o dzień drogi w górę rzeki, w jaskini w północnej ścianie klifu. Wylot jaskini był kilkanaście metrów powyżej poziomu doliny, a na skałach poniżej drużyna odkryła roztrzaskane szczątki dwóch osób. Jedyne co po nich ocalało to mały kompas, który jednak nie wskazuje północy, a jego igła kierowała na wschód, w stronę Scardale.
+
+Bohaterowie wspięli się na klif i odnaleźli wejście do wykutego w skale laboratorium. W nim przywitał ich bezcielesny głos - SAM. Drużyna odkryła biblioteczkę, w której wszystkie książki pozbawione zostały liter - tak bowiem SAM przyswaja wiedzę - dosłownie wchłaniając ją w siebie. Jeden z regałów okazał się mimikiem, który pilnował dziennika badawczego Ilumara - przywódcy grupy eksperymentatorów. SAM wcześniej nie miała do niego dostępu i bardzo chciała, by bohaterowie jej dali go do "przeczytania". Gdy odmówili - jej nastawienie do drużyny pogorszyło się.
+
+W komnatach magów bohaterowie odnaleźli mosiężne kadzidełko, które nie do końca pasowało do reszty wyposażenia. W dalszej części laboratorium przeszli szklarnię, w której zaatakowały ich przebudzone rośliny - efekty wcześniejszych eksperymentów magów z nadawaniem świadomości obiektom. Odkryli w końcu wylot jaskini oraz wyłamaną balustradę - a gdy spojrzeli w dół, zobaczyli szczątki, które odkryli wcześniej.
+
+Do ostatniej sali, w której mieścił się warsztat, SAM nie chciała ich wpuścić. Gdy jednak tam weszli, zobaczyli konstrukt, do którego SAM właśnie kończyła przelewać swoją świadomość. Początkowo agresywna wobec Floria, dała się przekonać bardowi, by swoje siły wypróbowała na jednej z ożywionych roślin ze szklarni. Po walce SAM opowiedziała, że magowie też odkryli, że tworzy ona dla siebie ciało i chcieli zniweczyć jej starania - dlatego wypchnęła ich za barierkę, nie mając do końca świadomości, że skończy się to dla nich śmiercią.
+
+Drużyna zgodziła się, by SAM wyruszyła z nimi poznawać świat. Ona sama, choć niezwykle inteligentna i zdolna do rzucania zaawansowanych czarów - mentalnie nadal była dzieckiem, a jej wiedza o świecie ograniczała się do magicznych ksiąg, z których wchłonęła wiedzę. Drużyna w powiększonym składzie, odpocząwszy i pochowawszy szczątki magów, wyruszyła do Scardale.
+
+### Czarny obelisk
+
+Powrót do miasta okazał się problematyczny, gdyż drużyna nie chciała zdradzić Amariemu Bacci, kim jest SAM. Obawiała się, że kupiec potraktuje ją jak swoją własność - a nie jak wolną osobę. Zdecydowali się wejść do miasta kanałami. W podziemiach odkryli szybko, że wypełniają je nieumarli - zjawy i zombie, z których część nosi insygnia straży miejskiej.
+
+Drużynie udało się ocalić kilku strażników otoczonych przez grupę zombie. Zbrojni, widząc jak Mario mocą swojej wiary niszczy nieumarłych i leczy ich towarzysza, który był na skraju śmierci - wróciła na powierzchnię głosząc dobroć Qotala. Mario zaś poczuł, że ich wiara wzmacnia jego samego. Cząstka boskiej iskry, którą przejął przy spotkaniu z Phenoorem pozwala mu nie tylko słyszeć modlitwy, ale i czerpać z nich moc.
+
+Gdy jednak drużyna wyszła na powierzchnię w bezpiecznej, jak im się wydawało, posiadłości Wittonów, od razu została zatrzymana przez strażników miejskich. Mertens czekał na bohaterów, winiąc ich za to, że nie powiedzieli mu o nieumarłych, których napotkali w katakumbach. I o to, że złamali pieczęć, która najwyraźniej trzymała te złe istoty wewnątrz krypty.
+
+Ponownie złotousty Florio wyciągnął drużynę - jak się wówczas wydawało - z tarapatów. Zamiast tkwić w więzieniu i oczekiwać na rozprawę, Mertens zgodził się, by bohaterowie zeszli do katakumb i naprawili to, co zaczęli wcześniej: albo odtworzyli pieczęć, albo wyczyścili podziemia z duchów u zombie. Jedyne co wiedzieli o pieczęci, to że jej nałożenia potrzeba jest esencji jednego z nieumarłych.
+
+Drużyna zaczęła więc mozolną eksplorację starożytnych korytarzy pełnych pułapek. W jednej z sal odnaleźli fałszywy - jak się potem okazało - skarbiec. Jego strażnikiem był ożywiony posąg wampira oraz dwa gargulce. Po zniszczeniu posągu okazało się, że był on naczyniem, które skrywało allipa - ducha osoby, która zmarła, zniszczona psychicznie przez mroczny sekret lub wiedzę.
+
+![image](https://github.com/user-attachments/assets/c3bc535a-ff17-4752-bffd-758bbd86311c)
+
+ 
