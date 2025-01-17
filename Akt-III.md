@@ -127,3 +127,7 @@ Drużyna zaczęła więc mozolną eksplorację starożytnych korytarzy pełnych 
 Bełkoczący stwór wypluwał z siebie słowa o czarnym obelisku i jego potężnej mocy. Wiele z tego się jednak nie dało zrozumieć. Zamiast podejmować walkę z allipem, SAM uznała, że spróbuje go wchłonąć - podobnie jak chłonie wiedzę z książek. Nie bez trudności, ale wyczyn ten się udał. SAM zaczęła porządkować chaotyczne strzępy informacji, która doprowadziły te istotę do szaleństwa.
 
 Dalsze badanie katakumb pozwoliło odnaleźć tajne przejście do prawdziwego tym razem skarbca. Tam drużyna stoczyła ciężki bój z żelaznymi strażnikami tego miejsca oraz samą komnatą, której ściany próbowały zgnieść intruzów. Niezwykłą skutecznością odznaczył się Nilparin, którego strzały walnie przyczyniły się do zniszczenia konstruktów. Obłowiwszy się skarbami, drużyna ruszyła na poszukiwanie czarnego obelisku. 
+
+Korzystając ze zdobytych magicznych przedmiotów, drużyna ożywiła szkielet. A ubrawszy go w zbroję Maria - nazwała go Jonatanem. Jonatan wpadł chwilę później w dwie pułapki i zakończył swój krótki nie-żywot. Wieczny odpoczynek trwał jednak krótko, bowiem ponownie ożywiony, tym razem jako Nataniel, szkielet otworzył drzwi do wielkiej sali.
+
+W niej drużyna napotkała przedziwny widok - oddział szkieletów w szyku bojowym otaczał stojący na środku komnaty obelisk z czarnego kamienia.  
