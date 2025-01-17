@@ -130,4 +130,6 @@ Dalsze badanie katakumb pozwoliło odnaleźć tajne przejście do prawdziwego ty
 
 Korzystając ze zdobytych magicznych przedmiotów, drużyna ożywiła szkielet. A ubrawszy go w zbroję Maria - nazwała go Jonatanem. Jonatan wpadł chwilę później w dwie pułapki i zakończył swój krótki nie-żywot. Wieczny odpoczynek trwał jednak krótko, bowiem ponownie ożywiony, tym razem jako Nataniel, szkielet otworzył drzwi do wielkiej sali.
 
-W niej drużyna napotkała przedziwny widok - oddział szkieletów w szyku bojowym otaczał stojący na środku komnaty obelisk z czarnego kamienia.  
+W niej drużyna napotkała przedziwny widok - oddział szkieletów w szyku bojowym otaczał stojący na środku komnaty obelisk z czarnego kamienia. Dowódcą tego upiornego regimentu był duch wojownika w płytowej zbroi. Na widok bohaterów duch nie zareagował agresywnie - jak inne nieumarłe w tych podziemiach. Duch próbował porozmawiać z drużyną, ta jednak uznała, że wdawanie się w konszachty z nieumarłymi jest zbyt ryzykowne i uderzyła na wrogów całą swoją mocą.
+
+Przemieniony w niedźwiedzia Maekar roztrzaskiwał swoimi pazurami ciężkozbrojne szkielety, Nilparin raził je celnymi strzałami, zaś Mario wykorzystując boską moc zniszczył większość pozostałych nieumarłych, a ich widmowego dowódcę zmusił do ucieczki.  
