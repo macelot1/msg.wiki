@@ -102,13 +102,15 @@ Warsztat był położony o dzień drogi w górę rzeki, w jaskini w północnej 
 
 Bohaterowie wspięli się na klif i odnaleźli wejście do wykutego w skale laboratorium. W nim przywitał ich bezcielesny głos - SAM. Drużyna odkryła biblioteczkę, w której wszystkie książki pozbawione zostały liter - tak bowiem SAM przyswaja wiedzę - dosłownie wchłaniając ją w siebie. Jeden z regałów okazał się mimikiem, który pilnował dziennika badawczego Ilumara - przywódcy grupy eksperymentatorów. SAM wcześniej nie miała do niego dostępu i bardzo chciała, by bohaterowie jej dali go do "przeczytania". Gdy odmówili - jej nastawienie do drużyny pogorszyło się.
 
+![image](https://github.com/user-attachments/assets/04b64ec9-608e-41b6-9c26-2ce1301e7551)
+
 W komnatach magów bohaterowie odnaleźli mosiężne kadzidełko, które nie do końca pasowało do reszty wyposażenia. W dalszej części laboratorium przeszli szklarnię, w której zaatakowały ich przebudzone rośliny - efekty wcześniejszych eksperymentów magów z nadawaniem świadomości obiektom. Odkryli w końcu wylot jaskini oraz wyłamaną balustradę - a gdy spojrzeli w dół, zobaczyli szczątki, które odkryli wcześniej.
 
 Do ostatniej sali, w której mieścił się warsztat, SAM nie chciała ich wpuścić. Gdy jednak tam weszli, zobaczyli konstrukt, do którego SAM właśnie kończyła przelewać swoją świadomość. Początkowo agresywna wobec Floria, dała się przekonać bardowi, by swoje siły wypróbowała na jednej z ożywionych roślin ze szklarni. Po walce SAM opowiedziała, że magowie też odkryli, że tworzy ona dla siebie ciało i chcieli zniweczyć jej starania - dlatego wypchnęła ich za barierkę, nie mając do końca świadomości, że skończy się to dla nich śmiercią.
 
 Drużyna zgodziła się, by SAM wyruszyła z nimi poznawać świat. Ona sama, choć niezwykle inteligentna i zdolna do rzucania zaawansowanych czarów - mentalnie nadal była dzieckiem, a jej wiedza o świecie ograniczała się do magicznych ksiąg, z których wchłonęła wiedzę. Drużyna w powiększonym składzie, odpocząwszy i pochowawszy szczątki magów, wyruszyła do Scardale.
 
-### Czarny obelisk
+### Niedokończona sprawa 
 
 Powrót do miasta okazał się problematyczny, gdyż drużyna nie chciała zdradzić Amariemu Bacci, kim jest SAM. Obawiała się, że kupiec potraktuje ją jak swoją własność - a nie jak wolną osobę. Zdecydowali się wejść do miasta kanałami. W podziemiach odkryli szybko, że wypełniają je nieumarli - zjawy i zombie, z których część nosi insygnia straży miejskiej.
 
@@ -122,4 +124,6 @@ Drużyna zaczęła więc mozolną eksplorację starożytnych korytarzy pełnych 
 
 ![image](https://github.com/user-attachments/assets/c3bc535a-ff17-4752-bffd-758bbd86311c)
 
- 
+Bełkoczący stwór wypluwał z siebie słowa o czarnym obelisku i jego potężnej mocy. Wiele z tego się jednak nie dało zrozumieć. Zamiast podejmować walkę z allipem, SAM uznała, że spróbuje go wchłonąć - podobnie jak chłonie wiedzę z książek. Nie bez trudności, ale wyczyn ten się udał. SAM zaczęła porządkować chaotyczne strzępy informacji, która doprowadziły te istotę do szaleństwa.
+
+Dalsze badanie katakumb pozwoliło odnaleźć tajne przejście do prawdziwego tym razem skarbca. Tam drużyna stoczyła ciężki bój z żelaznymi strażnikami tego miejsca oraz samą komnatą, której ściany próbowały zgnieść intruzów. Niezwykłą skutecznością odznaczył się Nilparin, którego strzały walnie przyczyniły się do zniszczenia konstruktów. Obłowiwszy się skarbami, drużyna ruszyła na poszukiwanie czarnego obelisku. 
